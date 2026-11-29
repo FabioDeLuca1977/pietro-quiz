@@ -133,6 +133,8 @@ window.REVIEW = [
     "color": "#dc2626",
     "items": [
       { "id": "sto-interr-5", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "🎤 Il tutor: studiamo insieme o interrogazione (ChatGPT con la voce)", "html": "ripasso/storia-interrogazione.html", "pages": "Solo il libro e le slide del prof: un pezzo alla volta, oppure domande come all'orale" },
+      { "id": "sto-tutor-fs", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "🎤 Fisica e storia: prima il ripasso, poi l'interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-storia-tutor.html", "pages": "Scegli la materia: ripasso pezzo per pezzo, poi 8 domande con il voto" },
+      { "id": "sto-slide-5", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "Slide da scorrere (telefono e PC)", "html": "ripasso/storia-slide.html", "pages": "34 slide grandi, una idea alla volta, pp. 132-177" },
       { "id": "sto-html-5", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "Lo schema: slide del prof e libro, un blocco alla volta", "html": "ripasso/storia-cap5-6.html", "pages": "pp. 130-149 e 156-177, con le domande ✋ e il ripasso a voce" },
       { "id": "sto-pdf-5", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "Lo schema da stampare (11 pagine)", "pdf": "stampa/storia-cap5-6-schema.pdf", "pdfPages": 11, "pages": "pp. 130-149 e 156-177" },
       {
@@ -175,6 +177,7 @@ window.REVIEW = [
     "color": "#ea580c",
     "items": [
       { "id": "fis-interr-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "🎤 Il tutor: studiamo insieme o interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-interrogazione.html", "pages": "Solo il tuo libro: un pezzo alla volta, oppure domande come all'orale" },
+      { "id": "fis-tutor-fs", "topic": "Cap. 2 · La misura di una grandezza", "title": "🎤 Fisica e storia: prima il ripasso, poi l'interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-storia-tutor.html", "pages": "Scegli la materia: ripasso pezzo per pezzo, poi 8 domande con il voto" },
       { "id": "fis-slide-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "Slide da scorrere (telefono e PC)", "html": "ripasso/fisica-slide.html", "pages": "27 slide grandi, una idea alla volta, pp. 51-59" },
       { "id": "fis-html-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "Strumenti, errori, incertezza, cifre significative, incertezza relativa (§1-6)", "html": "ripasso/fisica-misura.html", "pages": "pp. 51-59, con le domande ✋ e il ripasso a voce" },
       { "id": "fis-pdf-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "La misura di una grandezza: da stampare (12 pagine)", "pdf": "stampa/fisica-misura-sintesi.pdf", "pdfPages": 12, "pages": "pp. 51-59, con gli esercizi assegnati" },

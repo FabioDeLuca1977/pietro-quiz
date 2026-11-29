@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storia a piccoli passi · Minoici, Micenei, poleis</title>
+<style>
+:root { --bg:#2a0a0a; --card:#ffffff; --ink:#1b1b1b; --acc:#b91c1c; --acc2:#3f3f46; --key:#fff1a8; --q:#e8f1fb; }
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; background:var(--bg); }
+body { font-family:"Segoe UI", system-ui, Arial, sans-serif; color:var(--ink); }
+#deck { height:100dvh; overflow-y:auto; scroll-snap-type:y mandatory; }
+section { height:100dvh; scroll-snap-align:start; display:flex; align-items:center; justify-content:center; padding:20px 14px 72px; }
+.card { background:var(--card); width:min(100%, 980px); max-height:100%; overflow:auto; border-radius:22px; padding:clamp(18px, 3vw, 44px); border-top:10px solid var(--acc);
+        font-size:clamp(16px, min(1.1vw + 12px, 3.1vh), 30px); line-height:1.42; }
+.b .card { border-top-color:var(--acc2); }
+.tag { display:inline-block; font-size:.62em; font-weight:700; color:#fff; background:var(--acc); padding:3px 12px; border-radius:20px; margin-bottom:8px; }
+.b .tag { background:var(--acc2); }
+h2 { margin:0 0 .45em; font-size:1.35em; line-height:1.2; }
+ul, ol { margin:.2em 0; padding-left:1.2em; } li { margin:.3em 0; }
+.rem { border-left:6px solid #e0b400; background:#fffbe6; padding:.35em .7em; margin:.5em 0; border-radius:6px; font-weight:700; }
+.prof { border-left:6px solid #059669; background:#ecfdf5; padding:.35em .7em; margin:.5em 0; border-radius:6px; }
+.prof::before { content:"🧑‍🏫 Dalle slide del prof"; display:block; font-weight:700; color:#047857; font-size:.8em; }
+.diff { border-left:6px solid #dc2626; background:#fef2f2; padding:.35em .7em; margin:.5em 0; border-radius:6px; }
+.q { background:var(--q); border-radius:10px; padding:.4em .7em; margin-top:.6em; }
+.q b { white-space:nowrap; }
+details { margin-top:.35em; }
+summary { cursor:pointer; color:#1d4ed8; font-weight:700; font-size:.9em; }
+details p { margin:.3em 0 0; }
+.noi { color:#1d4ed8; }
+table { border-collapse:collapse; width:100%; margin:.3em 0; }
+td, th { border:2px solid #f3d9d9; padding:.3em .55em; vertical-align:top; text-align:left; }
+td:first-child { font-weight:700; }
+.big { font-size:1.5em; text-align:center; margin:.3em 0; }
+.hint { text-align:center; color:#666; font-size:.8em; }
+#bar { position:fixed; top:0; left:0; height:6px; background:#ffd23f; width:0; z-index:5; transition:width .2s; }
+#nav { position:fixed; bottom:10px; left:50%; transform:translateX(-50%); display:flex; gap:10px; align-items:center; z-index:5; }
+#nav button { font-size:20px; width:48px; height:48px; border-radius:50%; border:0; background:#ffd23f; cursor:pointer; }
+#num { color:#fff; font-size:16px; min-width:60px; text-align:center; }
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="deck">
+
+<section><div class="card">
+  <div class="big">🏛️</div>
+  <h2 style="text-align:center">Storia a piccoli passi<br>Dai Minoici alla Grecia delle poleis</h2>
+  <p style="text-align:center">Capitolo 5 (pp. 130-149) e capitolo 6 (pp. 156-177)</p>
+  <div class="rem">Una slide alla volta. Leggi, poi rispondi alla domanda ✋ a voce, senza guardare. Solo dopo apri «Risposta».</div>
+  <p class="hint">Scorri in giù, usa le frecce ↓ o i pulsanti in basso.<br>Riquadro verde = slide del prof. Le pagine sono quelle del libro. Le frasi in blu con 👉 sono nostre.</p>
+</div></section>
+
+<section><div class="card"><span class="tag">Per partire</span>
+  <h2>Alcune cose le conosci già</h2>
+  <ul>
+    <li>I <b>Fenici</b> avevano un alfabeto. I Greci lo prenderanno e lo adatteranno alla loro lingua (p. 158).</li>
+    <li>Gli <b>Hittiti</b> furono travolti dai <b>«popoli del mare»</b>. Gli stessi popoli forse distrussero anche i Micenei (pp. 143-144).</li>
+    <li>L'<b>Iliade</b> di Omero racconta la <b>guerra di Troia</b>. Qui scopri che cosa c'è di vero (pp. 142-144).</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> che cosa racconta l'Iliade?
+  <details><summary>Risposta</summary><p>La guerra di Troia.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">La linea del tempo · 1</span>
+  <h2>🕰️ Creta e i Micenei</h2>
+  <table>
+    <tr><td>3000 a.C.</td><td>Creta cresce: più abitanti e più ricchezza (p. 132)</td></tr>
+    <tr><td>2300-1700 a.C.</td><td>Creta: fase palaziale, scrittura geroglifica (p. 135)</td></tr>
+    <tr><td>1700-1450 a.C.</td><td>Creta: fase neo-palaziale, Lineare A (p. 135)</td></tr>
+    <tr><td>XVI-XV sec. a.C.</td><td>I Micenei conquistano le Cicladi e Creta; Lineare B (p. 140)</td></tr>
+    <tr><td>metà XIII sec. a.C.</td><td>I Micenei conquistano Troia (p. 142)</td></tr>
+    <tr><td>1200 a.C.</td><td>Fine della civiltà micenea (pp. 143-144)</td></tr>
+  </table>
+  <p class="noi">👉 Le date sono del libro e delle slide, messe in fila da noi.</p>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">La linea del tempo · 2</span>
+  <h2>🕰️ Dai secoli bui alle poleis</h2>
+  <table>
+    <tr><td>1200-800 a.C.</td><td>Medioevo ellenico, i «secoli bui» (p. 145)</td></tr>
+    <tr><td>IX sec. a.C.</td><td>Inizia l'età arcaica (p. 158)</td></tr>
+    <tr><td>776 a.C.</td><td>Prime Olimpiadi (cap. 6, §4)</td></tr>
+    <tr><td>VIII-VI sec. a.C.</td><td>Seconda colonizzazione: la Magna Grecia (p. 167)</td></tr>
+    <tr><td>VII sec. a.C.</td><td>I Lidi inventano la moneta (cap. 6, §3)</td></tr>
+  </table>
+  <div class="q">✋ <b>Prova a dire:</b> fra quali date va il Medioevo ellenico?
+  <details><summary>Risposta</summary><p>Fra il 1200 e l'800 a.C.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §1 · pp. 132-133</span>
+  <h2>Lo sviluppo di Creta</h2>
+  <div class="prof">Popolata sin dal Neolitico, Creta nel 3000 a.C. ebbe un forte incremento demografico grazie alla produzione alimentare e di metalli. Dal 2300 a.C. si formarono città con palazzi. I Cretesi si affermarono come marinai e mercanti.</div>
+  <ul>
+    <li>Creta è un <b>«ponte»</b> tra Europa, Vicino Oriente e Africa (132).</li>
+    <li>Produceva un <b>surplus</b> (più cibo del necessario) e lo scambiava con metalli e materie prime (133).</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> perché Creta diventò ricca?
+  <details><summary>Risposta</summary><p>Produceva più del necessario (surplus) e lo scambiava: i Cretesi erano marinai e mercanti.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §1 · pp. 134-135</span>
+  <h2>Le tre scritture di Creta</h2>
+  <table>
+    <tr><td>Geroglifica</td><td>2300-1700 a.C.</td></tr>
+    <tr><td>Lineare A</td><td>1700-1500 a.C. · civiltà <b>minoica</b> (pre-greca) · <b>non decifrata</b></td></tr>
+    <tr><td>Lineare B</td><td>dal XV secolo a.C. · civiltà <b>micenea</b> (greca) · decifrata da <b>Michael Ventris</b> nel 1952</td></tr>
+  </table>
+  <p>Le scoprì l'archeologo <b>Arthur Evans</b> (134).</p>
+  <div class="q">✋ <b>Prova a dire:</b> quale scrittura è greco antico?
+  <details><summary>Risposta</summary><p>La Lineare B, quella dei Micenei.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §1 · p. 135</span>
+  <h2>Le tre fasi di Creta</h2>
+  <div class="prof">Tre fasi, basate sulla costruzione dei palazzi.</div>
+  <table>
+    <tr><td>Palaziale</td><td>2300-1700 a.C.</td></tr>
+    <tr><td>Neo-palaziale</td><td>1700-1450 a.C.</td></tr>
+    <tr><td>Post-palaziale</td><td>1450-1200 a.C.</td></tr>
+  </table>
+  <div class="rem">Palazzi ricchi di stanze e cortili, ma città senza mura → si pensa a una società ricca e pacifica.</div>
+  <div class="q">✋ <b>Prova a dire:</b> perché si pensa che Creta fosse pacifica?
+  <details><summary>Risposta</summary><p>Perché le città non avevano mura.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §2 · pp. 136-137</span>
+  <h2>La società minoica</h2>
+  <div class="prof">Probabilmente la società era in mano a <b>signori locali</b> (forse re) che vivevano nei palazzi e controllavano terre e commerci. Probabilmente c'era un'ampia <b>classe burocratica</b>. Nei palazzi c'erano <b>magazzini</b> per le scorte portate dai contadini.</div>
+  <p>I palazzi più antichi: <b>Cnosso, Festo, Mallia</b> (136).</p>
+  <div class="q">✋ <b>Prova a dire:</b> perché sappiamo poco di come funzionava?
+  <details><summary>Risposta</summary><p>Perché non ci sono fonti scritte traducibili.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §2 · p. 137</span>
+  <h2>La fase palaziale e la distruzione del 1700</h2>
+  <div class="prof">Artigianato ricco: ceramica (stile <b>Kamarés</b>), metalli (<b>ascia bipenne</b>), gioielli. Città distrutte verso il 1700 a.C. Ipotesi: terremoto, disordini civili, invasione.</div>
+  <div class="diff">⚠️ <b>Libro e slide non dicono la stessa cosa.</b><br>Slide: la causa più accreditata è la calamità naturale.<br>Libro: per il terremoto «non c'è certezza» (137).<br>Se te lo chiedono, di' tutte e due.</div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §2 · pp. 137-139</span>
+  <h2>La fase neo-palaziale e la fine</h2>
+  <div class="prof">Palazzi ricostruiti nello stesso stile, con affreschi colorati, colonnati, vasche con tubature. Giochi acrobatici con i tori. <b>Talassocrazia</b> (dominio del mare). Crollo improvviso: eruzione del vulcano di <b>Thera</b> (Santorini) e arrivo dei <b>Micenei</b>.</div>
+  <p>Il mito: <b>Teseo</b> uccide il <b>Minotauro</b> nel Labirinto, con il gomitolo di <b>Arianna</b> (139).</p>
+  <div class="q">✋ <b>Prova a dire:</b> quali sono le due cause della fine della civiltà minoica?
+  <details><summary>Risposta</summary><p>L'eruzione del vulcano di Thera e l'arrivo dei Micenei.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 5 · §3 · p. 140</span>
+  <h2>Chi erano i Micenei</h2>
+  <div class="prof">I Micenei (o <b>Achei</b>) erano un popolo <b>indoeuropeo</b>. Area: Grecia continentale (Peloponneso, Attica, Tessaglia) e isole dell'Egeo. Periodo: 1750-1200 a.C. circa. <b>Monarchie militari</b>; città con alte mura (<b>mura ciclopiche</b>) e dentro il <b>palazzo del re</b>.</div>
+  <p>Il nome viene da <b>Micene</b>. Altri palazzi: Pilo, Tirinto, Tebe, Sparta (140).</p>
+  <div class="q">✋ <b>Prova a dire:</b> perché le mura si chiamano «ciclopiche»?
+  <details><summary>Risposta</summary><p>I massi erano così grandi che si pensava solo i Ciclopi potessero sollevarli.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 5 · §3 · pp. 140-142</span>
+  <h2>Dove arrivarono i Micenei</h2>
+  <div class="prof">Tra XVI e XV secolo conquistarono <b>Creta</b> e le <b>Cicladi</b>. Scali per i commerci in <b>Sicilia e Sardegna</b>. Prime colonie in <b>Anatolia</b>. Nel XIII secolo conquistarono <b>Troia</b> e lo stretto dei Dardanelli.</div>
+  <ul>
+    <li>Cercavano materie prime, come l'<b>ambra</b> (141).</li>
+    <li>Gli insediamenti in Asia Minore sono la <b>«prima colonizzazione»</b> greca (141).</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> che cos'è la «prima colonizzazione»?
+  <details><summary>Risposta</summary><p>Gli insediamenti dei Micenei in Asia Minore.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 5 · §3 · pp. 142-144</span>
+  <h2>La società micenea</h2>
+  <table>
+    <tr><td>wanax</td><td>il re</td></tr>
+    <tr><td>lawagétas</td><td>il capo militare</td></tr>
+    <tr><td>dàmoi</td><td>comunità di villaggi, ognuna guidata da un <b>basileus</b></td></tr>
+    <tr><td>gherusìa</td><td>consiglio di anziani dove si riunivano i basileus</td></tr>
+    <tr><td>sacerdoti</td><td>importanti</td></tr>
+    <tr><td>scribi</td><td>scrivevano le tavolette: tributi, terre, truppe</td></tr>
+    <tr><td>gli altri</td><td>niente proprietà privata, tributi al palazzo; poi gli <b>schiavi</b> («doéro»)</td></tr>
+  </table>
+  <div class="q">✋ <b>Prova a dire:</b> chi era il lawagétas?
+  <details><summary>Risposta</summary><p>Il capo militare, accanto al re (wanax).</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 5 · §3 · pp. 143-144</span>
+  <h2>La fine dei Micenei (1200 a.C.)</h2>
+  <div class="prof">Quasi tutti i palazzi furono dati alle fiamme. Documento importante: le <b>tavole di Pilo</b>.</div>
+  <p>Le ipotesi:</p>
+  <ol>
+    <li>l'arrivo dei <b>Dori</b>;</li>
+    <li>le incursioni dei <b>popoli del mare</b>;</li>
+    <li><b>carestie</b> e guerre civili.</li>
+  </ol>
+  <div class="q">✋ <b>Prova a dire:</b> che cosa raccontano le tavolette di Pilo?
+  <details><summary>Risposta</summary><p>Preparativi di difesa lungo la costa.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 5 · §3 · da p. 142</span>
+  <h2>Schliemann e Troia</h2>
+  <ul>
+    <li><b>Heinrich Schliemann</b> credeva che Omero raccontasse fatti veri. Dal <b>1871</b> scavò a <b>Hissarlik</b> (Turchia).</li>
+    <li>Nel 1873 trovò il <b>«tesoro di Priamo»</b>.</li>
+    <li><b>Carl Blegen</b> scoprì <b>nove fasi</b> della città: la Troia dei Micenei è probabilmente <b>Troia VII</b>.</li>
+    <li>A Micene Schliemann trovò una <b>maschera funeraria d'oro</b> e la credette di Agamennone.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> quale Troia è probabilmente quella dei Micenei?
+  <details><summary>Risposta</summary><p>Troia VII.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §4 · da p. 145</span>
+  <h2>Il Medioevo ellenico (1200-800 a.C.)</h2>
+  <div class="prof">Si chiama così perché se ne sa pochissimo: <b>non ci sono fonti scritte</b>. Fu probabilmente un'<b>età di transizione</b> (di passaggio) che portò alla nascita delle <b>polis</b>. I <b>poemi omerici</b> nacquero probabilmente dall'unione di canti di quel periodo.</div>
+  <ul>
+    <li>Si chiama anche <b>«secoli bui»</b>.</li>
+    <li>I canti li cantavano poeti girovaghi: <b>aèdi</b> e <b>rapsòdi</b>.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> perché è un periodo importante?
+  <details><summary>Risposta</summary><p>Perché porta alla nascita delle polis.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §4</span>
+  <h2>La nuova società</h2>
+  <div class="prof">Crollò la figura del <b>re</b>. Sopravvissero le comunità di villaggi, le <b>casate aristocratiche</b>, il <b>basileus</b> e la <b>gherusia</b>. Si affermò un'<b>assemblea popolare</b> (<b>agorà</b>). Per il cibo, autosufficienza; per i metalli, guerre e <b>razzìe</b>.</div>
+  <ul>
+    <li>Invece della vendetta si può accettare un compenso in denaro: la <b>poiné</b> (da cui «pena»).</li>
+    <li>L'assemblea non ha vero potere: il popolo (<b>démos</b>) conta poco.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> che cos'era l'agorà?
+  <details><summary>Risposta</summary><p>L'assemblea popolare che discuteva le questioni pubbliche.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · §4 · p. 147</span>
+  <h2>I valori: xenìa e timé</h2>
+  <div class="prof">Sacra l'<b>ospitalità</b> (<b>xenìa</b>). L'<b>onore</b> (<b>timé</b>) si dimostra con coraggio e forza fisica: la vendetta è un dovere sociale. Importante la <b>pubblica stima</b>. La poesia ha un ruolo educativo. Dèi <b>antropomorfi</b> ed <b>eroi</b>.</div>
+  <ul>
+    <li>Ospitalità violata: <b>Paride</b> con Menelao. Rispettata: <b>Glauco e Diomede</b> si scambiano le armi.</li>
+    <li>È una <b>«cultura della vergogna»</b>: niente divieti, ma modelli da imitare e paura del giudizio degli altri (147).</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> che cosa sono la xenìa e la timé?
+  <details><summary>Risposta</summary><p>La xenìa è l'ospitalità; la timé è l'onore.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 5 · ripasso</span>
+  <h2>🔁 Ripasso del capitolo 5, a voce</h2>
+  <ol>
+    <li>Che cosa distingue la Lineare A dalla Lineare B?</li>
+    <li>Descrivi la società micenea, dal wanax agli schiavi.</li>
+    <li>Perché il Medioevo ellenico si chiama così?</li>
+  </ol>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 6 · §1 · pp. 158-159</span>
+  <h2>L'età arcaica</h2>
+  <p class="noi">👉 Per il capitolo 6 non ci sono slide del prof: c'è solo il libro.</p>
+  <ul>
+    <li>Nel <b>IX secolo a.C.</b> finisce il Medioevo ellenico e inizia l'<b>età arcaica</b> (158).</li>
+    <li>Dall'VIII secolo torna la scrittura: un <b>alfabeto</b> preso dai <b>Fenici</b> (158).</li>
+    <li>La <b>«coppa di Nestore»</b>, trovata a Ischia, ha una delle prime scritte in alfabeto greco (159).</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> da chi prendono l'alfabeto i Greci?
+  <details><summary>Risposta</summary><p>Dai Fenici.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 6 · §1</span>
+  <h2>Le tre stirpi dei Greci</h2>
+  <p>Ognuna con il suo dialetto:</p>
+  <table>
+    <tr><td>Dori</td><td>Peloponneso: Sparta, Corinto, Argo</td></tr>
+    <tr><td>Ioni</td><td>coste dell'Asia Minore (Ionia) e Attica: Atene</td></tr>
+    <tr><td>Eoli</td><td>isole dell'Egeo (Lesbo) e Beozia: Tebe</td></tr>
+  </table>
+  <div class="q">✋ <b>Prova a dire:</b> a quale stirpe appartiene Atene?
+  <details><summary>Risposta</summary><p>Agli Ioni.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 6 · §1</span>
+  <h2>Perché nascono le poleis</h2>
+  <p>Diverse <b>concause</b> (cause che agiscono insieme):</p>
+  <ol>
+    <li><b>Più agricoltura</b>: nuovi granai, il grano si conserva meglio.</li>
+    <li><b>Più abitanti</b>: servono nuove terre.</li>
+    <li><b>Gli opliti</b>: i contadini diventano soldati e combattono fianco a fianco nella <b>falange</b>.</li>
+  </ol>
+  <div class="q">✋ <b>Prova a dire:</b> da che cosa viene la parola «opliti»?
+  <details><summary>Risposta</summary><p>Da ópla, «armi».</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §2</span>
+  <h2>Che cos'è la polis</h2>
+  <ul>
+    <li>In Omero <b>pólis</b> era la <b>città alta</b> (acropoli); il popolo viveva nella città bassa, l'<b>ásty</b>.</li>
+    <li>Dall'VIII secolo pólis vuol dire <b>tutta la città</b>: centro e territorio intorno.</li>
+  </ul>
+  <div class="rem">Pólis = città-Stato: libera da poteri esterni; il potere di decidere spetta a tutti i cittadini (polítai).</div>
+  <p>Libertà di parola in assemblea: <b>parresía</b>.</p>
+  <div class="q">✋ <b>Prova a dire:</b> che cos'è una città-Stato?
+  <details><summary>Risposta</summary><p>Una città libera da poteri esterni, dove il potere di decidere spetta a tutti i cittadini.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §2</span>
+  <h2>I tipi di polis</h2>
+  <table>
+    <tr><td>monarchica</td><td>un solo magistrato a vita, il «re» (basiléus)</td></tr>
+    <tr><td>aristocratica</td><td>«governo dei migliori» (áristoi)</td></tr>
+    <tr><td>oligarchica</td><td>«governo di pochi» (olígoi)</td></tr>
+    <tr><td>democratica</td><td>il popolo (démos) riunito in assemblea</td></tr>
+  </table>
+  <p>Spesso le forme erano mescolate.</p>
+  <div class="q">✋ <b>Prova a dire:</b> che cosa vuol dire «oligarchia»?
+  <details><summary>Risposta</summary><p>Governo di pochi.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §2</span>
+  <h2>Timocrazia e tirannide</h2>
+  <ul>
+    <li><b>Timocrazia</b> (VII-VI secolo): si governa in base alla <b>ricchezza</b>.</li>
+    <li>Nascono <b>lotte civili</b>: aristocratici contro commercianti, artigiani e poveri.</li>
+    <li>Il <b>tiranno</b> prende il potere con mezzi straordinari, a volte illegali. Lo appoggiano commercianti, artigiani e cittadini umili.</li>
+    <li>Tiranni famosi: Fidone, Cipselo, Falaride, Policrate, <b>Pisistrato</b> (Atene).</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> chi appoggiava il tiranno?
+  <details><summary>Risposta</summary><p>Commercianti, artigiani e cittadini umili.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 6 · §3 · p. 167</span>
+  <h2>La seconda colonizzazione</h2>
+  <p>I contadini si indebitano e perdono la terra. Tra VIII e VI secolo i Greci fondano nuove città in tutto il Mediterraneo.</p>
+  <table>
+    <tr><td>apoikía</td><td>la colonia («trasferimento della casa»)</td></tr>
+    <tr><td>metrópolis</td><td>la città di partenza («città madre»)</td></tr>
+    <tr><td>ecista</td><td>il «fondatore»: guida la spedizione dopo aver consultato l'oracolo di <b>Delfi</b></td></tr>
+  </table>
+  <div class="q">✋ <b>Prova a dire:</b> chi era l'ecista?
+  <details><summary>Risposta</summary><p>Il fondatore che guidava la spedizione, dopo aver consultato l'oracolo di Delfi.</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 6 · §3 · pp. 167-169</span>
+  <h2>Le colonie e la Magna Grecia</h2>
+  <ul>
+    <li>Le colonie sono <b>più egualitarie</b>: le terre sono divise in parti uguali. Lì nascono le prime <b>leggi scritte</b> e i primi <b>filosofi</b>.</li>
+    <li>Sicilia e Italia del Sud: la <b>Magna Grecia</b> (167).</li>
+    <li><b>Ischia</b> è la più antica, verso il 770 a.C. (169). Poi Cuma, Napoli, Taranto, Sibari, Crotone.</li>
+    <li>In Sicilia: <b>Siracusa</b> (fondata da Corinto nel 733 a.C.), Agrigento, Selinunte. I Greci lottano contro i <b>Cartaginesi</b>.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> nomina tre colonie della Magna Grecia.
+  <details><summary>Risposta</summary><p>Per esempio Ischia, Napoli, Taranto (oppure Cuma, Sibari, Crotone, Siracusa, Agrigento, Selinunte).</p></details></div>
+</div></section>
+
+<section class="b"><div class="card"><span class="tag">Cap. 6 · §3</span>
+  <h2>Commercio, moneta, filosofia</h2>
+  <ul>
+    <li>Nasce una classe <b>«media»</b>: artigiani, marinai, mercanti.</li>
+    <li>La <b>moneta</b> la inventano i <b>Lidi</b> nel VII secolo: prende il posto del <b>baratto</b>.</li>
+    <li>Anche i <b>templi</b> prestavano denaro, come banche.</li>
+    <li>Nasce la <b>filosofia</b> («amore per la sapienza»): la verità si cerca con la ragione (<b>lógos</b>), non con il mito.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> chi ha inventato la moneta, e che cosa sostituisce?
+  <details><summary>Risposta</summary><p>I Lidi, nel VII secolo. Sostituisce il baratto.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §4</span>
+  <h2>Un solo popolo, una religione</h2>
+  <ul>
+    <li>Tante poleis, ma <b>un solo popolo</b>: stessa lingua, religione, miti.</li>
+    <li>Niente testi sacri; il contatto con gli dèi avviene anche senza sacerdoti.</li>
+    <li>Gli dèi <b>olimpici</b> sono <b>antropomorfi</b>: corpo, pregi e difetti umani, ma <b>immortali</b>.</li>
+    <li>La religione è <b>«politica»</b>: le feste sono anche feste della città, pagate dallo Stato.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> perché la religione greca si dice «politica»?
+  <details><summary>Risposta</summary><p>Perché le feste religiose sono anche feste della città, pagate dallo Stato.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §4</span>
+  <h2>I culti privati</h2>
+  <table>
+    <tr><td>dionisismo</td><td>riti per Dioniso, con le <b>menadi</b></td></tr>
+    <tr><td>misteri di Eleusi</td><td>per Demetra e Persefone, solo per gli «iniziati»</td></tr>
+    <tr><td>orfismo</td><td>crede nella reincarnazione dell'anima (<b>metempsicosi</b>)</td></tr>
+  </table>
+  <div class="q">✋ <b>Prova a dire:</b> che cos'è la metempsicosi?
+  <details><summary>Risposta</summary><p>La reincarnazione dell'anima, in cui crede l'orfismo.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §4</span>
+  <h2>Gli oracoli e Delfi</h2>
+  <ul>
+    <li>L'<b>oracolo</b> è il luogo dove si fa una domanda a un dio e si riceve una risposta.</li>
+    <li>A <b>Delfi</b> c'è l'oracolo di <b>Apollo</b>: risponde la sacerdotessa <b>Pizia</b>.</li>
+    <li>Nessuna colonia nasceva senza chiedere alla Pizia.</li>
+    <li>Sul tempio: <b>«conosci te stesso»</b>.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> chi era la Pizia?
+  <details><summary>Risposta</summary><p>La sacerdotessa che rispondeva all'oracolo di Apollo a Delfi.</p></details></div>
+</div></section>
+
+<section><div class="card"><span class="tag">Cap. 6 · §4</span>
+  <h2>Le Olimpiadi</h2>
+  <ul>
+    <li>Dal <b>776 a.C.</b>, ogni <b>quattro anni</b>, a <b>Olimpia</b>, in onore di <b>Zeus</b>.</li>
+    <li>Solo maschi adulti, liberi e greci. <b>«Tregua sacra»</b>: niente guerre durante i giochi.</li>
+    <li>Gare: corsa, lotta, pugilato, pentathlon, corse di cavalli.</li>
+    <li>Altri giochi: Pitici (Delfi), Istmici (Corinto), Nemei (Nemea).</li>
+    <li>Per i Greci contava solo <b>vincere</b>.</li>
+  </ul>
+  <div class="q">✋ <b>Prova a dire:</b> che cos'era la tregua sacra?
+  <details><summary>Risposta</summary><p>Durante i giochi non si facevano guerre.</p></details></div>
+</div></section>
+
+<section><div class="card">
+  <div class="big">💪</div>
+  <h2 style="text-align:center">Fatto!</h2>
+  <p>Ora rispondi a voce, senza guardare:</p>
+  <ol>
+    <li>Quali sono le tre ipotesi sulla fine dei Micenei?</li>
+    <li>Quali sono i tipi di polis?</li>
+    <li>Che differenza c'è tra la prima e la seconda colonizzazione?</li>
+  </ol>
+  <p class="hint">Cap. 6, §3 e §4: spiegati in classe, non ancora assegnati.</p>
+</div></section>
+
+</div>
+<div id="nav"><button id="up" aria-label="Slide precedente">↑</button><span id="num"></span><button id="dn" aria-label="Slide successiva">↓</button></div>
+<script>
+const deck=document.getElementById('deck'), S=[...deck.children], bar=document.getElementById('bar'), num=document.getElementById('num');
+const cur=()=>Math.round(deck.scrollTop/deck.clientHeight);
+const go=i=>S[Math.max(0,Math.min(S.length-1,i))].scrollIntoView({behavior:'smooth'});
+const upd=()=>{const i=cur();num.textContent=(i+1)+' / '+S.length;bar.style.width=((i+1)/S.length*100)+'%';};
+deck.addEventListener('scroll',upd); upd();
+document.getElementById('up').onclick=()=>go(cur()-1);
+document.getElementById('dn').onclick=()=>go(cur()+1);
+document.addEventListener('keydown',e=>{ if(['ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();go(cur()+1);} if(['ArrowUp','PageUp'].includes(e.key)){e.preventDefault();go(cur()-1);} });
+</script>
+</body>
+</html>
