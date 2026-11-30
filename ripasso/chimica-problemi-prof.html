@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Problemi di chimica del prof, guidati</title>
+<style>
+:root { --acc:#2f7d32; --ink:#1b1b1b; --soft:#f3f7f3; --hint:#fff6dd; --blue:#1d4ed8; }
+* { box-sizing:border-box; }
+body { margin:0; background:#eef3ee; color:var(--ink); font:18px/1.55 "Segoe UI", system-ui, Arial, sans-serif; }
+main { max-width:560px; margin:0 auto; min-height:100svh; padding:12px 16px 90px; }
+.top { display:flex; justify-content:space-between; align-items:center; font-size:14px; color:#555; }
+.progress { height:8px; background:#d6e2d6; border-radius:6px; margin:8px 0 12px; overflow:hidden; }
+.bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+.card { display:none; background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.card.on { display:block; }
+.lab { font-size:13px; font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:.04em; }
+h1 { font-size:22px; margin:4px 0 8px; }
+h2 { font-size:20px; margin:4px 0 8px; }
+.prob { background:var(--soft); border-left:5px solid var(--acc); border-radius:8px; padding:8px 12px; margin:6px 0 10px; }
+ol.g { padding-left:22px; margin:6px 0; } ol.g > li { margin:8px 0; }
+details { background:var(--hint); border-radius:8px; padding:4px 10px; margin:4px 0; font-size:16px; }
+summary { cursor:pointer; font-weight:600; }
+.f { font-family:Consolas, monospace; background:#f1f1f1; padding:0 5px; border-radius:4px; white-space:nowrap; }
+.noi { color:var(--blue); }
+table { border-collapse:collapse; width:100%; font-size:16px; margin:6px 0; }
+td { border:1px solid #d6e2d6; padding:4px 8px; vertical-align:top; }
+.write { display:none; }
+.nav { position:fixed; left:0; right:0; bottom:0; display:flex; gap:10px; justify-content:center; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:#eef3eeee; }
+.nav button { font:inherit; font-size:17px; padding:10px 22px; border-radius:12px; border:0; background:var(--acc); color:#fff; min-width:130px; }
+.nav button.sec { background:#c9d8c9; color:#1b1b1b; }
+@media print {
+  @page { size:A4; margin:12mm; }
+  body { background:#fff; font-size:11.5pt; line-height:1.4; }
+  h2 { font-size:14pt; margin:2px 0 4px; } ol.g > li { margin:4px 0; } details { font-size:10.5pt; padding:2px 8px; }
+  main { max-width:none; padding:0; }
+  .top, .progress, .nav { display:none !important; }
+  main { min-height:0 !important; }
+  .card { position:static; float:none; }
+  .card { display:block; box-shadow:none; border:2px solid #cfdccf; margin:0 0 10px; break-inside:avoid; }
+  details { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .write { display:block; border:1.5px dashed #999; border-radius:8px; height:80px; margin-top:6px; padding:4px 8px; color:#888; font-size:11pt; }
+  .prob, .bar { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+</style>
+</head>
+<body><main>
+<div class="top"><span>🧪 Problemi del prof</span><span id="count"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+
+<section class="card">
+<div class="lab">Parti da qui</div>
+<h1>Questo lo sai già</h1>
+<p>Sono gli 8 problemi del foglio del prof. Li fai <b>uno alla volta</b>, con 3 domande che ti guidano.</p>
+<p>Prima un ripasso delle formule. Le conosci già: sono del libro.</p>
+<table>
+<tr><td>Densità</td><td><span class="f">d = m ÷ V</span> → <span class="f">V = m ÷ d</span> · <span class="f">m = d × V</span> (p. 18 e 20)</td></tr>
+<tr><td>% m/m</td><td><span class="f">g soluto ÷ g soluzione × 100</span> (p. 47)</td></tr>
+<tr><td>% V/V</td><td><span class="f">mL soluto ÷ mL soluzione × 100</span> (p. 48)</td></tr>
+<tr><td>% m/V</td><td><span class="f">g soluto ÷ mL soluzione × 100</span> (p. 49)</td></tr>
+<tr><td>Calore</td><td><span class="f">q = C × m × ΔT</span> e <span class="f">ΔT = T finale − T iniziale</span> (p. 26)</td></tr>
+<tr><td>Calorie</td><td><span class="f">1 cal = 4,18 J</span> (p. 22) · <span class="f">1 kJ = 1000 J</span></td></tr>
+</table>
+<p><b>Attenzione</b>: soluzione = soluto + solvente.</p>
+<p>Per ogni problema chiediti sempre: <b>che cosa mi chiede? Quali dati ho? Quale formula li collega?</b></p>
+</section>
+
+<section class="card">
+<div class="lab">Problema 5 del prof · densità</div>
+<h2>L'acetone</h2>
+<div class="prob">L'acetone ha una densità di 0,791 g/mL. Calcola quanto volume occupano 25 g di acetone.</div>
+<ol class="g">
+<li>Che cosa ti chiede?<details><summary>💡 Suggerimento</summary>Il <b>volume</b> (V), in mL.</details></li>
+<li>Quali dati hai?<details><summary>💡 Suggerimento</summary>La densità d = 0,791 g/mL e la massa m = 25 g.</details></li>
+<li>Quale formula li collega?<details><summary>💡 Suggerimento</summary>Cerchi il volume: <span class="f">V = m ÷ d</span>. I grammi si semplificano e restano i mL.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 1 del prof · densità</div>
+<h2>Il volume di un oggetto</h2>
+<div class="prob">Calcola il volume di un oggetto che ha una densità di 0,87 g/cm³, sapendo che la sua massa è 0,50 kg.</div>
+<ol class="g">
+<li>Che cosa ti chiede?<details><summary>💡 Suggerimento</summary>Il <b>volume</b>, in cm³.</details></li>
+<li>Quali dati hai? Sono nella stessa unità?<details><summary>💡 Suggerimento</summary>La densità è in <b>grammi</b> per cm³, la massa in <b>kilogrammi</b>. Prima trasforma la massa in grammi: 1 kg = 1000 g.</details></li>
+<li>Quale formula li collega?<details><summary>💡 Suggerimento</summary><span class="f">V = m ÷ d</span>, con la massa in grammi.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 2 del prof · concentrazione</div>
+<h2>Il sale nell'acqua</h2>
+<div class="prob">Calcola la concentrazione percentuale in massa di una soluzione ottenuta sciogliendo 15,6 g di NaCl in 135 g di acqua.</div>
+<ol class="g">
+<li>Che cosa ti chiede?<details><summary>💡 Suggerimento</summary>La <b>% m/m</b>: quanti grammi di soluto ci sono in 100 g di soluzione.</details></li>
+<li>Chi è il soluto? E quanto pesa la soluzione?<details><summary>💡 Suggerimento</summary>Il soluto è il sale (15,6 g). L'acqua è il solvente. La soluzione è soluto + solvente: 15,6 g + 135 g.</details></li>
+<li>Quale formula li collega?<details><summary>💡 Suggerimento</summary><span class="f">g soluto ÷ g soluzione × 100</span>. Attenzione: sotto va la soluzione, non solo l'acqua.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 6 del prof · concentrazione</div>
+<h2>Lo stesso, con un altro sale</h2>
+<div class="prob">Calcola la concentrazione percentuale massa/massa (% m/m) di una soluzione ottenuta sciogliendo 15,00 g di K₂SO₄ in 180,00 g di acqua.</div>
+<ol class="g">
+<li>Assomiglia a un problema che hai appena fatto: quale?<details><summary>💡 Suggerimento</summary>Al problema 2: cambia solo il sale.</details></li>
+<li>Quanto pesa la soluzione?<details><summary>💡 Suggerimento</summary>Soluto + solvente: 15,00 g + 180,00 g.</details></li>
+<li>Quale formula usi?<details><summary>💡 Suggerimento</summary><span class="f">g soluto ÷ g soluzione × 100</span>.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 3 del prof · concentrazione e densità</div>
+<h2>La bottiglia di vino</h2>
+<div class="prob">Una bottiglia di vino da 750 mL ha gradazione 12 % V/V. Quanti grammi di etanolo contiene? (densità dell'etanolo = 0,789 g/mL)</div>
+<ol class="g">
+<li>Che cosa vuol dire 12 % V/V?<details><summary>💡 Suggerimento</summary>12 mL di alcol (etanolo) ogni 100 mL di vino. È l'esempio del libro (p. 48).</details></li>
+<li>Primo passo: quanti mL di etanolo ci sono in 750 mL?<details><summary>💡 Suggerimento</summary>Il 12 % di 750 mL: <span class="f">750 × 12 ÷ 100</span>.</details></li>
+<li>Secondo passo: ti chiede i grammi, non i mL. Quale formula passa dal volume alla massa?<details><summary>💡 Suggerimento</summary>La densità: <span class="f">m = d × V</span>, con il volume di etanolo che hai trovato.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 7 del prof · concentrazione e densità</div>
+<h2>La soluzione da 1,2 g/mL</h2>
+<div class="prob">Una soluzione con densità 1,2 g/mL è stata preparata pesando 50 g di soluto e 800 g di solvente. Quale sarà la concentrazione % m/V della soluzione finale?</div>
+<ol class="g">
+<li>Che cosa ti chiede? Che cosa ti manca?<details><summary>💡 Suggerimento</summary>La % m/V: grammi di soluto ÷ <b>mL</b> di soluzione × 100. Hai i grammi di soluto, ma non il volume della soluzione.</details></li>
+<li>Quanto pesa la soluzione?<details><summary>💡 Suggerimento</summary>Soluto + solvente: 50 g + 800 g.</details></li>
+<li>Come trovi il volume della soluzione?<details><summary>💡 Suggerimento</summary>Con la densità della soluzione: <span class="f">V = m ÷ d</span>. Poi usa <span class="f">g soluto ÷ mL soluzione × 100</span>.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 4 del prof · calore</div>
+<h2>L'acqua che si scalda</h2>
+<div class="prob">Quale sarà la temperatura finale di un campione di 250 g di acqua alla temperatura di 10 °C, se gli vengono forniti 90 kJ?</div>
+<ol class="g">
+<li>Che cosa ti chiede?<details><summary>💡 Suggerimento</summary>La <b>temperatura finale</b>. Prima trovi di quanto sale la temperatura (ΔT), poi la aggiungi ai 10 °C.</details></li>
+<li>Quali dati hai? Che cosa manca nel testo?<details><summary>💡 Suggerimento</summary>m = 250 g; q = 90 kJ = 90 000 J; T iniziale = 10 °C. Manca il calore specifico dell'acqua: lo trovi sul libro, 4,184 J/g × °C (p. 25).</details></li>
+<li>Quale formula li collega?<details><summary>💡 Suggerimento</summary><span class="f">q = C × m × ΔT</span> (p. 26). <span class="noi">👉 Cerchi ΔT, quindi dividi: <span class="f">ΔT = q ÷ (C × m)</span>.</span> Poi <span class="f">T finale = T iniziale + ΔT</span>.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Problema 8 del prof · calore</div>
+<h2>Il blocco di rame</h2>
+<div class="prob">Un blocco di rame di massa 5 g si trova alla temperatura iniziale di 25 °C. Gli viene fornito un calore Q = 120 J. Determina la temperatura finale, sapendo che il calore specifico del rame è 0,093 cal/g °C.</div>
+<ol class="g">
+<li>Assomiglia a un problema che hai appena fatto: quale? Che cosa c'è di diverso?<details><summary>💡 Suggerimento</summary>Al problema 4. Di diverso: il calore è in <b>joule</b>, il calore specifico in <b>calorie</b>.</details></li>
+<li>Come metti tutto nella stessa unità?<details><summary>💡 Suggerimento</summary>Con <span class="f">1 cal = 4,18 J</span> (p. 22). Per esempio trasformi i 120 J in calorie: <span class="f">120 ÷ 4,18</span>.</details></li>
+<li>Poi quale formula?<details><summary>💡 Suggerimento</summary>Come nel problema 4: <span class="noi">👉 <span class="f">ΔT = q ÷ (C × m)</span></span>, e poi <span class="f">T finale = 25 °C + ΔT</span>.</details></li>
+</ol>
+<div class="write">Calcolo:</div>
+</section>
+
+<section class="card">
+<div class="lab">Finito</div>
+<h1>Ripassa a voce</h1>
+<ol>
+<li>Se conosci massa e densità, come trovi il volume?</li>
+<li>Perché nella % m/m sotto va la soluzione e non il solvente?</li>
+<li>In un problema sul calore, che cosa devi controllare prima di fare il conto?</li>
+</ol>
+<p>Le soluzioni le ha il genitore: confrontale insieme.</p>
+</section>
+
+<div class="nav"><button class="sec" id="prev" type="button">← Indietro</button><button id="next" type="button">Avanti →</button></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];let i=0;
+const bar=document.getElementById('bar'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(){cards.forEach((c,k)=>c.classList.toggle('on',k===i));bar.style.width=((i+1)/cards.length*100)+'%';count.textContent=(i+1)+' / '+cards.length;prev.disabled=i===0;next.textContent=i===cards.length-1?'Ricomincia':'Avanti →';window.scrollTo(0,0);}
+prev.onclick=()=>{if(i>0){i--;show();}};next.onclick=()=>{i=i===cards.length-1?0:i+1;show();};
+if(location.hash==='#stampa'){document.querySelectorAll('details').forEach(d=>d.open=true);}
+show();
+</script>
+</body></html>
