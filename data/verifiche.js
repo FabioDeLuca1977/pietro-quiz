@@ -9,6 +9,60 @@
 
 window.VERIFICHE = [
   {
+    id:      "fis-cap2",
+    subject: "fisica",
+    date:    "2026-12-03",
+    title:   "Fisica: capitolo 2",
+    what:    "La misura di una grandezza: studiare fino a p. 59; esercizi p. 73 n. 19, 20, 26, 29",
+    when:    "per giovedì 3 dicembre",
+    steps: [
+      { k: "1 · Scorri le slide", d: "Una idea alla volta, con la domanda ✋",
+        items: ["fis-slide-m1"] },
+      { k: "2 · Con il tutor", d: "Studia con lui un pezzo alla volta, oppure fatti interrogare",
+        items: ["fis-interr-m1"] },
+      { k: "Sul libro", d: "Esercizi di p. 73: n. 19, 20, 26 e 29." }
+    ]
+  },
+  {
+    id:      "ita-nomi",
+    subject: "italiano",
+    date:    "2026-12-03",
+    title:   "Grammatica: nomi concreti e astratti",
+    what:    "La grammatica bella A, § 2.2, pp. 241-243; esercizi p. 243 n. 9, 10, 11 e 13",
+    when:    "per giovedì 3 dicembre",
+    steps: [
+      { k: "1 · La scheda", d: "La regola del libro in 8 schermate, poi i suggerimenti per gli esercizi",
+        items: ["gram-nomi-ca"] },
+      { k: "Sul libro", d: "Esercizi di p. 243: n. 9, 10, 11 e 13." }
+    ]
+  },
+  {
+    id:      "en-wordlist",
+    subject: "inglese",
+    date:    "2026-12-04",
+    title:   "Inglese: word list",
+    what:    "Studiare e completare la word list di p. 146 (tradurre i vocaboli) + esercizio n. 1",
+    when:    "per venerdì 4 dicembre",
+    steps: [
+      { k: "Sul libro", d: "Word list di p. 146: scrivi la traduzione di ogni parola, poi fai l'esercizio 1. Ripeti le parole a voce: copri la colonna dell'italiano e prova a dirle." }
+    ]
+  },
+  {
+    id:      "sto-cap5-6",
+    subject: "storia",
+    title:   "Storia: capitoli 5 e 6",
+    what:    "Minoici, Micenei, Medioevo ellenico, Grecia delle poleis. Assegnate: pp. 132-142 e 158-165",
+    when:    "data della verifica da fissare",
+    steps: [
+      { k: "1 · La sintesi", d: "Tutto in breve, con 3 domande a voce per ogni parte",
+        items: ["sto-sintesi-html", "sto-sintesi-pdf"] },
+      { k: "2 · Le slide", d: "Una idea alla volta",
+        items: ["sto-slide-5"] },
+      { k: "3 · Con il tutor", d: "Studia con lui un pezzo alla volta, poi fatti interrogare",
+        items: ["sto-interr-5"] }
+    ]
+  },
+  {
     id:      "arte-creta",
     subject: "arte",
     date:    "2026-12-04",
@@ -26,6 +80,7 @@ window.VERIFICHE = [
   {
     id:      "sci-chimica",
     subject: "scienze",
+    date:    "2026-12-01",
     title:   "Interrogazione di chimica",
     what:    "Separazione, trasformazioni fisiche e chimiche, teorie della materia (prof Flaccavento)",
     when:    "iniziata venerdì 20 novembre; martedì 24 «ripassare per l'interrogazione»",
