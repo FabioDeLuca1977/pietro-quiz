@@ -692,6 +692,16 @@ window.REVIEW = [
     ]
   },
   {
+    "subject": "arte",
+    "icon": "🏛️",
+    "color": "#b45309",
+    "items": [
+      { "id": "arte-tutor", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "🎤 Il tutor: studiamo insieme o interrogazione (ChatGPT con la voce)", "html": "ripasso/arte-tutor.html", "pages": "Arte cicladica e cretese pp. 48-54 (senza Micene) e ripasso dell'arte egizia" },
+      { "id": "arte-sintesi-html", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "📄 La sintesi (telefono e PC)", "html": "ripasso/arte-sintesi.html", "pages": "Cicladi, Creta, ripasso Egizi: opere, date e classificazioni del libro" },
+      { "id": "arte-sintesi-pdf", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "📄 La sintesi da stampare (5 pagine)", "pdf": "stampa/arte-sintesi.pdf", "pdfPages": 5, "pages": "Con 3 domande a voce per ogni parte" }
+    ]
+  },
+  {
     "subject": "inglese",
     "icon": "🇬🇧",
     "color": "#7c3aed",
