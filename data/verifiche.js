@@ -37,47 +37,6 @@ window.VERIFICHE = [
     ]
   },
   {
-    id:      "en-wordlist",
-    subject: "inglese",
-    date:    "2026-12-04",
-    title:   "Inglese: word list",
-    what:    "Studiare e completare la word list di p. 146 (tradurre i vocaboli) + esercizio n. 1",
-    when:    "per venerdì 4 dicembre",
-    steps: [
-      { k: "Sul libro", d: "Word list di p. 146: scrivi la traduzione di ogni parola, poi fai l'esercizio 1. Ripeti le parole a voce: copri la colonna dell'italiano e prova a dirle." }
-    ]
-  },
-  {
-    id:      "sto-cap5-6",
-    subject: "storia",
-    title:   "Storia: capitoli 5 e 6",
-    what:    "Minoici, Micenei, Medioevo ellenico, Grecia delle poleis. Assegnate: pp. 132-142 e 158-165",
-    when:    "data della verifica da fissare",
-    steps: [
-      { k: "1 · La sintesi", d: "Tutto in breve, con 3 domande a voce per ogni parte",
-        items: ["sto-sintesi-html", "sto-sintesi-pdf"] },
-      { k: "2 · Le slide", d: "Una idea alla volta",
-        items: ["sto-slide-5"] },
-      { k: "3 · Con il tutor", d: "Studia con lui un pezzo alla volta, poi fatti interrogare",
-        items: ["sto-interr-5"] }
-    ]
-  },
-  {
-    id:      "arte-creta",
-    subject: "arte",
-    date:    "2026-12-04",
-    title:   "Interrogazione di arte",
-    what:    "Arte cicladica e cretese, pp. 48-55 senza Micene; ripassare l'arte egizia (pp. 20-36)",
-    when:    "venerdì 4 dicembre, prima ora",
-    steps: [
-      { k: "1 · Leggi la sintesi", d: "Un blocco alla volta, con le 3 domande a voce alla fine di ogni parte",
-        items: ["arte-mappa-html", "arte-mappa-pdf", "arte-sintesi-html", "arte-sintesi-pdf"] },
-      { k: "2 · Con il tutor", d: "Studia con lui un pezzo alla volta, poi fatti interrogare. Allenati a presentare un'opera: titolo, data, materiale, che cosa rappresenta, come è fatta",
-        items: ["arte-tutor"] },
-      { k: "Sul libro", d: "pp. 48-54 da studiare; pp. 20-36 da ripassare. Porta il materiale da disegno e completa il pentagono nella Tavola 01 (p. 50, lato 5 cm)." }
-    ]
-  },
-  {
     id:      "sci-chimica",
     subject: "scienze",
     date:    "2026-12-01",
@@ -190,6 +149,7 @@ window.VERIFICHE = [
   {
     id:      "sto-geo",
     subject: "storia",
+    date:    "2026-12-01",   // nascosta: tolta dalla home il 02/12 su richiesta
     title:   "Verifica di geostoria",
     what:    "Egizi, Ebrei, Fenici, demografia",
     when:    "da recuperare: data da fissare",
