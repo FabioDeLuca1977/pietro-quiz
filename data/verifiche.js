@@ -17,7 +17,7 @@ window.VERIFICHE = [
     when:    "venerdì 4 dicembre, prima ora",
     steps: [
       { k: "1 · Leggi la sintesi", d: "Un blocco alla volta, con le 3 domande a voce alla fine di ogni parte",
-        items: ["arte-sintesi-html", "arte-sintesi-pdf"] },
+        items: ["arte-mappa-html", "arte-mappa-pdf", "arte-sintesi-html", "arte-sintesi-pdf"] },
       { k: "2 · Con il tutor", d: "Studia con lui un pezzo alla volta, poi fatti interrogare. Allenati a presentare un'opera: titolo, data, materiale, che cosa rappresenta, come è fatta",
         items: ["arte-tutor"] },
       { k: "Sul libro", d: "pp. 48-54 da studiare; pp. 20-36 da ripassare. Porta il materiale da disegno e completa il pentagono nella Tavola 01 (p. 50, lato 5 cm)." }
