@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nomi concreti e nomi astratti</title>
+<style>
+:root { --acc:#0e7490; --ink:#1b1b1b; --soft:#eef7f9; --hint:#fff6dd; --blue:#1d4ed8; }
+* { box-sizing:border-box; }
+body { margin:0; background:#eaf3f5; color:var(--ink); font:19px/1.55 "Segoe UI", system-ui, Arial, sans-serif; }
+main { max-width:560px; margin:0 auto; min-height:100svh; padding:12px 16px 90px; }
+.top { display:flex; justify-content:space-between; font-size:14px; color:#555; }
+.progress { height:8px; background:#cfe2e6; border-radius:6px; margin:8px 0 12px; overflow:hidden; }
+.bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+.card { display:none; background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.card.on { display:block; }
+.lab { font-size:13px; font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:.04em; }
+h1 { font-size:23px; margin:4px 0 10px; }
+.def { background:var(--soft); border-left:5px solid var(--acc); border-radius:8px; padding:8px 12px; margin:8px 0; }
+.ex { margin:6px 0; }
+.ex b { color:var(--acc); }
+.noi { color:var(--blue); }
+.pg { color:#777; font-size:14px; }
+table { border-collapse:collapse; width:100%; margin:8px 0; font-size:17px; }
+td, th { border:1px solid #cfe2e6; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:var(--soft); }
+details { background:var(--hint); border-radius:8px; padding:6px 10px; margin:8px 0; }
+summary { cursor:pointer; font-weight:600; }
+ol { padding-left:22px; } li { margin:6px 0; }
+.nav { position:fixed; left:0; right:0; bottom:0; display:flex; gap:10px; justify-content:center; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:#eaf3f5ee; }
+.nav button { font:inherit; font-size:17px; padding:10px 22px; border-radius:12px; border:0; background:var(--acc); color:#fff; min-width:130px; }
+.nav button.sec { background:#c3d9de; color:#1b1b1b; }
+@media print {
+  @page { size:A4; margin:12mm; }
+  body { background:#fff; font-size:13pt; }
+  main { max-width:none; padding:0; min-height:0; }
+  .top, .progress, .nav { display:none !important; }
+  .card { display:block; box-shadow:none; border:2px solid #cfe2e6; margin:0 0 10px; break-inside:avoid; }
+  .def, details, th { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+</style>
+</head>
+<body><main>
+<div class="top"><span>✏️ Grammatica · il nome</span><span id="count"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+
+<section class="card">
+<div class="lab">Parti da qui</div>
+<h1>Questo lo sai già fare</h1>
+<p>Pensa a un <b>cane</b>. Lo puoi vedere, toccare, sentire abbaiare.</p>
+<p>Ora pensa al <b>coraggio</b>. Non lo puoi toccare: lo pensi.</p>
+<p>Hai appena distinto un nome <b>concreto</b> da un nome <b>astratto</b>. È tutto qui.</p>
+<p class="pg">Libro «La grammatica bella A», Parte 3, § 2.2, pp. 241-242.</p>
+</section>
+
+<section class="card">
+<div class="lab">La regola · p. 241</div>
+<h1>Nomi concreti</h1>
+<p>I nomi comuni, in base al loro significato, possono essere <b>concreti</b> o <b>astratti</b>.</p>
+<div class="def">Sono definiti <b>concreti</b> i nomi comuni che hanno una <b>consistenza materiale</b> e sono <b>percepibili con i sensi</b>.</div>
+<p class="ex">Esempi del libro: <b>cane, montagna, piuma, latte, folletto</b>.</p>
+<p class="noi">👉 Attenzione al folletto: non esiste, ma se ci fosse lo vedresti e lo toccheresti. Per questo è concreto.</p>
+</section>
+
+<section class="card">
+<div class="lab">La regola · p. 241</div>
+<h1>Nomi astratti</h1>
+<div class="def">Sono definiti <b>astratti</b> tutti i nomi comuni che <b>non hanno una consistenza fisica</b>, ma sono invece un <b>prodotto del pensiero</b>, come idee, concetti, sentimenti.</div>
+<p class="ex">Esempi del libro: <b>esperienza, giustizia, amicizia, coraggio</b>.</p>
+</section>
+
+<section class="card">
+<div class="lab">Il metodo</div>
+<h1>Come li riconosci</h1>
+<table>
+<tr><th>Domanda</th><th>Se sì…</th></tr>
+<tr><td>Si può vedere, toccare, sentire, annusare, assaggiare?</td><td><b>concreto</b></td></tr>
+<tr><td>È un'idea, un concetto, un sentimento?</td><td><b>astratto</b></td></tr>
+</table>
+<p class="noi">👉 Spesso un nome astratto viene da un aggettivo o da un altro nome: <b>giusto → giustizia</b>, <b>coraggioso → coraggio</b>. Ti servirà nell'esercizio 9.</p>
+</section>
+
+<section class="card">
+<div class="lab">I casi a metà · pp. 241-242</div>
+<h1>Non sempre è facile</h1>
+<p>Il libro dice che per molti nomi è utile riflettere su quanto sono più o meno concreti.</p>
+<ul>
+<li><b>Nomi di azione</b> (<b>partenza, attesa, corsa</b>): si usano soprattutto per azioni concrete. «Ho fatto una <b>corsa</b> nel prato.»</li>
+<li>Un nome astratto può avere un significato concreto: «Non puoi togliermi la <b>libertà</b> di uscire.»</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="lab">L'uso figurato · p. 242</div>
+<h1>Lo stesso nome, due sensi</h1>
+<p>L'<b>uso figurato</b> può far sì che un nome concreto diventi astratto.</p>
+<table>
+<tr><td>Ho la congiuntivite all'<b>occhio</b> destro.</td><td><b>concreto</b></td></tr>
+<tr><td>Mio fratello ha <b>occhio</b> per gli affari.</td><td><b>astratto</b></td></tr>
+</table>
+<p class="noi">👉 Nell'esercizio 11 fai proprio questo: lo stesso nome in due frasi, una volta C e una volta A.</p>
+<details><summary>💡 E il rosso? (riquadro del libro)</summary>Colori, odori, temperatura non hanno una vera consistenza fisica, ma non sono nemmeno un prodotto del pensiero. Sono casi limite: il libro dice che si possono chiamare semplicemente «nomi comuni di cosa».</details>
+</section>
+
+<section class="card">
+<div class="lab">Prima degli esercizi · p. 243</div>
+<h1>Che cosa ti chiedono</h1>
+<ol>
+<li><b>Es. 9</b>: da un nome o un aggettivo, il nome astratto. <details><summary>💡 Suggerimento</summary>Chiediti: «come si chiama la qualità di chi è…?». Come per giusto → giustizia.</details></li>
+<li><b>Es. 10</b>: sottolinea i concreti, evidenzia gli astratti. <details><summary>💡 Suggerimento</summary>Per ogni nome fai la domanda: lo posso toccare o vedere? Alla fine guarda se uno dei concreti può avere anche un senso figurato.</details></li>
+<li><b>Es. 11</b>: stesso nome, due frasi, C o A. <details><summary>💡 Suggerimento</summary>Nella frase c'è la parte del corpo vera, o un modo di dire?</details></li>
+<li><b>Es. 13</b>: dalla definizione, il nome astratto. <details><summary>💡 Suggerimento</summary>Sono parole difficili: se non ti viene, scrivi quello che hai capito e chiedi in classe. Puoi usare il vocabolario.</details></li>
+</ol>
+</section>
+
+<section class="card">
+<div class="lab">Finito</div>
+<h1>Rispondi a voce</h1>
+<ol>
+<li>Che cos'è un nome concreto? Dimmi un esempio.</li>
+<li>Che cos'è un nome astratto? Dimmi un esempio.</li>
+<li>«Occhio» è concreto o astratto? Dipende: perché?</li>
+</ol>
+</section>
+
+<div class="nav"><button class="sec" id="prev" type="button">← Indietro</button><button id="next" type="button">Avanti →</button></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];let i=0;
+const bar=document.getElementById('bar'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(){cards.forEach((c,k)=>c.classList.toggle('on',k===i));bar.style.width=((i+1)/cards.length*100)+'%';count.textContent=(i+1)+' / '+cards.length;prev.disabled=i===0;next.textContent=i===cards.length-1?'Ricomincia':'Avanti →';window.scrollTo(0,0);}
+prev.onclick=()=>{if(i>0){i--;show();}};next.onclick=()=>{i=i===cards.length-1?0:i+1;show();};
+show();
+</script>
+</body></html>
