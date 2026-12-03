@@ -9,6 +9,34 @@
 
 window.VERIFICHE = [
   {
+    id:      "arte-creta",
+    subject: "arte",
+    date:    "2026-12-04",
+    title:   "Interrogazione di arte",
+    what:    "Arte cicladica e cretese, pp. 48-55 senza Micene; ripassare l'arte egizia (pp. 20-36)",
+    when:    "venerdì 4 dicembre, prima ora",
+    steps: [
+      { k: "1 · La mappa", d: "Cicladi e Creta su una pagina, Egizi sull'altra: gira i rami e prova a ridirli",
+        items: ["arte-mappa-html", "arte-mappa-pdf"] },
+      { k: "2 · La sintesi", d: "Un blocco alla volta, con le 3 domande a voce alla fine di ogni parte",
+        items: ["arte-sintesi-html", "arte-sintesi-pdf"] },
+      { k: "3 · Con il tutor", d: "Fatti interrogare. Allenati a presentare un'opera: titolo, data, materiale, che cosa rappresenta, come è fatta",
+        items: ["arte-tutor"] },
+      { k: "Disegno", d: "Porta il materiale da disegno e completa il pentagono nella Tavola 01 (libro p. 50, lato 5 cm)." }
+    ]
+  },
+  {
+    id:      "en-wordlist",
+    subject: "inglese",
+    date:    "2026-12-04",
+    title:   "Inglese: word list",
+    what:    "Studiare e completare la word list di p. 146 (tradurre i vocaboli) + esercizio n. 1",
+    when:    "per venerdì 4 dicembre",
+    steps: [
+      { k: "Sul libro", d: "Word list di p. 146: scrivi la traduzione di ogni parola, poi fai l'esercizio 1. Ripeti le parole a voce: copri la colonna dell'italiano e prova a dirle." }
+    ]
+  },
+  {
     id:      "fis-cap2",
     subject: "fisica",
     date:    "2026-12-03",
