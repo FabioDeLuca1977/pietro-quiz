@@ -725,6 +725,7 @@ window.REVIEW = [
     "icon": "🇬🇧",
     "color": "#7c3aed",
     "items": [
+      { "id": "en-wordlist-146", "topic": "Word list p. 146 (per il 4 dicembre)", "title": "📝 Word list di p. 146 ed esercizio 1: la scheda", "html": "ripasso/inglese-word-list-p146.html", "pages": "New Identity A2-B1, p. 146: daily routines, smartphones, le ore, keep it real; un aiuto per le parole difficili" },
       { "id": "en-daily", "topic": "Daily routine · scheda del prof (1 dicembre)", "title": "🎧 Daily routine: ascolta, ripeti, racconta la tua giornata", "html": "ripasso/inglese-daily-routine.html", "pages": "Pearson pp. 39-42: dialogo, 12 azioni, usually, la giornata di Albert. Con gli audio" },
       { "id": "en-gt-1", "topic": "Grammar test · venerdì 27 novembre", "title": "Le regole, una scheda per argomento", "html": "ripasso/inglese-regole-schede.html", "pages": "To be, have got, 's, there is/are, articoli, possessivi, can, this/that, question words, adverbs of manner" },
       { "id": "en-gt-2", "topic": "Grammar test · venerdì 27 novembre", "title": "Le regole da ritagliare (4 fogli A4)", "pdf": "stampa/inglese-regole-da-ritagliare.pdf", "pdfPages": 4, "pages": "16 schede grandi, 4 per foglio" },
