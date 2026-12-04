@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Epica: la contesa tra Achille e Agamennone</title>
+<style>
+:root { --acc:#6d28d9; --ink:#1b1b1b; --soft:#f1ebfd; --hint:#fff6dd; --blue:#1d4ed8; }
+* { box-sizing:border-box; }
+body { margin:0; background:#ece6f8; color:var(--ink); font:19px/1.55 "Segoe UI", system-ui, Arial, sans-serif; }
+main { max-width:560px; margin:0 auto; min-height:100svh; padding:12px 16px 90px; }
+.top { display:flex; justify-content:space-between; font-size:14px; color:#555; }
+.progress { height:8px; background:#d9cdf3; border-radius:6px; margin:8px 0 12px; overflow:hidden; }
+.bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+.card { display:none; background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.card.on { display:block; }
+.lab { font-size:13px; font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:.04em; }
+h1 { font-size:23px; margin:4px 0 10px; }
+.box { background:var(--soft); border-left:5px solid var(--acc); border-radius:8px; padding:8px 12px; margin:8px 0; }
+.noi { color:var(--blue); }
+table { border-collapse:collapse; width:100%; margin:8px 0; font-size:17px; }
+td, th { border:1px solid #d9cdf3; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:var(--soft); }
+details { background:var(--hint); border-radius:8px; padding:6px 10px; margin:6px 0; font-size:17px; }
+summary { cursor:pointer; font-weight:600; }
+ol, ul { padding-left:24px; } li { margin:7px 0; }
+.nav { position:fixed; left:0; right:0; bottom:0; display:flex; gap:10px; justify-content:center; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:#ece6f8ee; }
+.nav button { font:inherit; font-size:17px; padding:10px 22px; border-radius:12px; border:0; background:var(--acc); color:#fff; min-width:130px; }
+.nav button.sec { background:#d9cdf3; color:#1b1b1b; }
+</style>
+</head>
+<body><main>
+<div class="top"><span>⚔️ Epica · Iliade, canto I</span><span id="count"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+
+<section class="card">
+<div class="lab">Parti da qui</div>
+<h1>Una lite: la sai riconoscere</h1>
+<p>Due persone litigano davanti a tutti. Si insultano. Uno minaccia, l'altro risponde. Alla fine qualcuno li ferma. Una scena così la sai già leggere.</p>
+<p>Il brano è <b>«La contesa tra Achille e Agamennone»</b> (contesa = lite), Iliade, canto I. Sul libro di Epica: <b>pp. 108-113</b>.</p>
+<div class="box">Compito per <b>mercoledì 9</b>: esercizi di <b>p. 115, n. 10-14</b>.<br>Lunedì 7: n. 10, 11, 12. Martedì 8: n. 13 e 14.</div>
+</section>
+
+<section class="card">
+<div class="lab">Che cosa succede · p. 108</div>
+<h1>Il punto della storia</h1>
+<ul>
+<li>Agamennone ha rifiutato di restituire <b>Criseide</b> al padre Crise.</li>
+<li>Per vendetta il dio <b>Apollo</b> manda una <b>pestilenza</b> (una malattia che uccide molti) nel campo dei Greci.</li>
+<li><b>Achille</b> convoca un'assemblea. L'indovino <b>Calcante</b> dice la verità: Agamennone deve restituire Criseide.</li>
+<li>Agamennone accetta, ma vuole un'altra ricompensa: <b>Briseide</b>, la schiava di Achille.</li>
+<li>Nasce uno <b>scontro di parole</b> violento. Lo ferma solo la dea <b>Atena</b>.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="lab">Chi è chi</div>
+<h1>I personaggi</h1>
+<table>
+<tr><td><b>Agamennone</b></td><td>il capo dei Greci. Nel testo è anche «il figlio di Atreo»</td></tr>
+<tr><td><b>Achille</b></td><td>il guerriero più forte. Nel testo è anche «il figlio di Peleo»</td></tr>
+<tr><td><b>Calcante</b></td><td>l'indovino</td></tr>
+<tr><td><b>Criseide</b></td><td>la figlia di Crise, data in premio ad Agamennone</td></tr>
+<tr><td><b>Briseide</b></td><td>la schiava di Achille</td></tr>
+<tr><td><b>Atena</b> ed <b>Era</b></td><td>due dee: Era manda Atena a fermare Achille</td></tr>
+</table>
+<p class="noi">👉 Gli eroi spesso non sono chiamati per nome ma con il nome del padre: «figlio di Atreo» = Agamennone, «figlio di Peleo» = Achille.</p>
+</section>
+
+<section class="card">
+<div class="lab">Chiavi di lettura · p. 114</div>
+<h1>Botta e risposta</h1>
+<p>La lite è una <b>sequenza di botta e risposta</b>. Agamennone e Achille parlano <b>tre volte</b> ciascuno:</p>
+<ol>
+<li>Agamennone contro Calcante</li>
+<li>Achille contro Agamennone (1)</li>
+<li>Agamennone contro Achille (1)</li>
+<li>Achille contro Agamennone (2)</li>
+<li>Agamennone contro Achille (2)</li>
+<li>Intervento di Atena</li>
+<li>Achille contro Agamennone (3)</li>
+</ol>
+</section>
+
+<section class="card">
+<div class="lab">Chiavi di lettura · p. 114</div>
+<h1>Potere contro valore</h1>
+<div class="box"><b>Agamennone</b> difende il suo <b>potere</b>. Cerca di sminuire Achille (sminuire = far sembrare meno importante): dice che la sua forza è un dono degli dèi.</div>
+<div class="box"><b>Achille</b> difende il <b>valore in battaglia</b>. È lui che combatte di più, ma riceve meno bottino. Per lui deve comandare chi vale.</div>
+<p>Tra i due c'è un <b>odio vecchio</b>: le accuse crescono a ogni battuta. La storia di Briseide lo fa esplodere.</p>
+</section>
+
+<section class="card">
+<div class="lab">Esercizio 10 · Lessico · lunedì</div>
+<h1>Trova gli insulti</h1>
+<p>Cerca nel testo tutti gli <b>insulti</b>, anche quelli <b>indiretti</b>. Copia la tabella sul quaderno: <b>verso · insulto · chi lo dice · chi lo riceve</b>.</p>
+<p>Il libro ne dà già due: v. 106 «Profeta di sventure…» (Agamennone → Calcante) e v. 123 «il più avido di tutti noi» (Achille → Agamennone).</p>
+<details><summary>💡 Che cos'è un insulto indiretto?</summary><span class="noi">👉 Non è una parolaccia, ma una frase che offende lo stesso. Per esempio: «non hai mai fatto niente di buono».</span></details>
+<details><summary>💡 Dove cercare</summary>I discorsi più pieni di insulti sono ai versi <b>105-110</b>, <b>151-162</b>, <b>177-184</b> e <b>227-236</b>. Ogni volta guarda chi sta parlando: «Gli rispose…».</details>
+</section>
+
+<section class="card">
+<div class="lab">Esercizio 11 · Interpreta · lunedì</div>
+<h1>Un invito che prende in giro?</h1>
+<p>Agamennone invita Achille a fare il sacrificio ad Apollo. Lo dice sul serio o lo prende in giro (tono <b>canzonatorio</b>)? Da che cosa lo capisci?</p>
+<details><summary>💡 Suggerimento</summary>Leggi i versi <b>149-150</b>. Come chiama Achille? Poi chiediti: un attimo prima i due si stavano facendo i complimenti o stavano litigando?</details>
+<details><summary>💡 Per rispondere</summary>Inizia così: «Secondo me il tono è… perché…». Va bene anche una risposta diversa, se la spieghi con un verso.</details>
+</section>
+
+<section class="card">
+<div class="lab">Esercizio 12 · Interpreta · lunedì</div>
+<h1>Perché Achille è arrabbiato?</h1>
+<p>In quali punti del testo si capiscono le <b>ragioni</b> del risentimento (rabbia che dura) di Achille?</p>
+<details><summary>💡 Suggerimento 1</summary>Versi <b>155-159</b>: i Troiani gli hanno fatto qualcosa?</details>
+<details><summary>💡 Suggerimento 2</summary>Versi <b>164-172</b>: chi combatte di più? Chi prende la ricompensa più grande?</details>
+<details><summary>💡 Suggerimento 3</summary>Versi <b>230-236</b>: che cosa fa Agamennone durante le battaglie, secondo Achille?</details>
+</section>
+
+<section class="card">
+<div class="lab">Esercizio 13 · Lessico e oralità · martedì</div>
+<h1>Le parole del potere</h1>
+<p>Agamennone non accetta critiche. Il libro dice: chi ha potere ma non riesce a farsi rispettare spesso zittisce chi non è d'accordo. Che cosa ne pensi?</p>
+<p><b>1.</b> Cerca <b>5 parole</b> che hanno a che fare con il <b>potere</b>.</p>
+<details><summary>💡 Dove cercarle</summary>Versi <b>147</b>, <b>177</b>, <b>181</b>, <b>184</b>, <b>190</b>, <b>239-244</b>.</details>
+<p><b>2.</b> Usale per dire <b>a voce</b> la tua opinione, per <b>2 minuti</b>.</p>
+<details><summary>💡 Come fare</summary><span class="noi">👉 Scrivi le 5 parole su un foglio. Poi dì tre cose: che cosa fa Agamennone; che cosa ne pensi tu; un esempio di oggi (a scuola, nello sport). Usa una parola della lista in ogni frase.</span></details>
+</section>
+
+<section class="card">
+<div class="lab">Esercizio 14 · Analizza · martedì</div>
+<h1>Gli epiteti delle donne</h1>
+<p>L'<b>epiteto</b> è un'espressione che accompagna sempre un nome (come «Achille dal passo veloce»).</p>
+<p><b>1.</b> Elenca gli epiteti dei <b>personaggi femminili</b>: Criseide, Briseide, Era, Atena.</p>
+<details><summary>💡 Dove cercarli</summary>Versi <b>146</b>, <b>189</b>, <b>199</b>, <b>203</b>, <b>210</b>. Aiutati con le note 13, 25, 28, 29 e 31 del libro.</details>
+<p><b>2.</b> Parlano soprattutto dell'<b>aspetto fisico</b> o del <b>carattere</b> (dimensione morale)?</p>
+<p><b>3.</b> Perché, secondo te? Di quale società sono espressione?</p>
+<details><summary>💡 Suggerimento</summary><span class="noi">👉 Confronta con gli epiteti di Achille: «potente nella corsa», «il più tremendo fra i guerrieri». Di lui si loda quello che fa. E delle donne?</span></details>
+</section>
+
+<section class="card">
+<div class="lab">Finito</div>
+<h1>Rispondi a voce</h1>
+<ol>
+<li>Perché Achille e Agamennone litigano?</li>
+<li>Chi ferma Achille, e come?</li>
+<li>Che differenza c'è tra potere e valore in questa lite?</li>
+</ol>
+</section>
+
+<div class="nav"><button class="sec" id="prev" type="button">← Indietro</button><button id="next" type="button">Avanti →</button></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];let i=0;
+const bar=document.getElementById('bar'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(){cards.forEach((c,k)=>c.classList.toggle('on',k===i));bar.style.width=((i+1)/cards.length*100)+'%';count.textContent=(i+1)+' / '+cards.length;prev.disabled=i===0;next.textContent=i===cards.length-1?'Ricomincia':'Avanti →';window.scrollTo(0,0);}
+prev.onclick=()=>{if(i>0){i--;show();}};next.onclick=()=>{i=i===cards.length-1?0:i+1;show();};
+show();
+</script>
+</body></html>

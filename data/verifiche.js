@@ -62,7 +62,8 @@ window.VERIFICHE = [
     what:    "Epica e Sparta con il tutor",
     when:    "piano di lunedì 7",
     steps: [
-      { k: "1 · Epica", d: "Esercizi a p. 115, n. 10, 11 e 12" },
+      { k: "1 · Epica", d: "Esercizi a p. 115, n. 10, 11 e 12",
+        items: ["epica-contesa"] },
       { k: "2 · Storia con il tutor", d: "ChatGPT con la voce: «Interrogazione», pezzo 11 (Sparta)",
         items: ["sto7-tutor"] }
     ]
@@ -76,7 +77,8 @@ window.VERIFICHE = [
     what:    "Epica, Sparta a voce, fisica",
     when:    "piano di martedì 8",
     steps: [
-      { k: "1 · Epica", d: "Esercizi a p. 115, n. 13 e 14" },
+      { k: "1 · Epica", d: "Esercizi a p. 115, n. 13 e 14",
+        items: ["epica-contesa"] },
       { k: "2 · Storia a voce", d: "Le 3 domande di Sparta alla fine della sintesi, senza guardare",
         items: ["sto7-sintesi-html"] },
       { k: "3 · Fisica (se c'è tempo)", d: "Esercizi di p. 73: n. 19, 20, 26, 29 (sono per giovedì)",
