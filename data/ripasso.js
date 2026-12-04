@@ -29,6 +29,7 @@ window.REVIEW = [
     "icon": "✍️",
     "color": "#d97706",
     "items": [
+      { "id": "gram-meteci", "topic": "Grammatica · analisi del verbo (per giovedì 10 dicembre)", "title": "✏️ I verbi dei «Meteci» (geostoria p. 192): la scheda", "html": "ripasso/grammatica-verbi-meteci.html", "pages": "I cinque passi dell'analisi, il paragrafo in 4 pezzi, un suggerimento per i verbi difficili" },
       { "id": "epica-contesa", "topic": "Epica · la contesa tra Achille e Agamennone (per mercoledì 9 dicembre)", "title": "⚔️ Achille contro Agamennone: la scheda per gli esercizi 10-14", "html": "ripasso/epica-contesa-achille.html", "pages": "Tutti i sogni del mondo – Epica, pp. 108-115: che cosa succede, chi è chi, potere e valore, un suggerimento per ogni esercizio" },
       { "id": "ant-favola", "topic": "Antologia · la favola (per mercoledì 9 dicembre)", "title": "📖 La favola e «Il topo di campagna e il topo di città»", "html": "ripasso/antologia-favola-topo.html", "pages": "Tutti i sogni del mondo, pp. 133-136: la regola, gli autori, il messaggio, un suggerimento per ogni esercizio" },
       { "id": "gram-nomi-ca", "topic": "Grammatica · nomi concreti e astratti (per giovedì 3 dicembre)", "title": "✏️ Nomi concreti e astratti: la scheda (telefono)", "html": "ripasso/nomi-concreti-astratti.html", "pages": "La grammatica bella A, § 2.2, pp. 241-243: la regola, gli esempi del libro, i suggerimenti per gli esercizi" },
