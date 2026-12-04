@@ -29,6 +29,7 @@ window.REVIEW = [
     "icon": "✍️",
     "color": "#d97706",
     "items": [
+      { "id": "ant-favola", "topic": "Antologia · la favola (per mercoledì 9 dicembre)", "title": "📖 La favola e «Il topo di campagna e il topo di città»", "html": "ripasso/antologia-favola-topo.html", "pages": "Tutti i sogni del mondo, pp. 133-136: la regola, gli autori, il messaggio, un suggerimento per ogni esercizio" },
       { "id": "gram-nomi-ca", "topic": "Grammatica · nomi concreti e astratti (per giovedì 3 dicembre)", "title": "✏️ Nomi concreti e astratti: la scheda (telefono)", "html": "ripasso/nomi-concreti-astratti.html", "pages": "La grammatica bella A, § 2.2, pp. 241-243: la regola, gli esempi del libro, i suggerimenti per gli esercizi" },
       { "id": "gram-html-1", "topic": "Grammatica · verbi e analisi logica", "title": "Verbi: tutti i modi e i tempi (essere, avere, mangiare)", "html": "ripasso/verbi-modi-tempi.html", "pages": "Pagina da telefono" },
       { "id": "gram-pdf-1", "topic": "Grammatica · verbi e analisi logica", "title": "Verbi da stampare (6 pagine)", "pdf": "stampa/verbi-essere-avere-mangiare.pdf", "pdfPages": 6, "pages": "Un modo per pagina" },

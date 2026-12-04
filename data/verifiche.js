@@ -32,7 +32,8 @@ window.VERIFICHE = [
     what:    "Antologia e Sparta",
     when:    "piano di sabato 5",
     steps: [
-      { k: "1 · Antologia", d: "Leggi il brano a p. 135. Solo lettura, niente esercizi" },
+      { k: "1 · Antologia", d: "Leggi il brano a p. 135. Solo lettura, niente esercizi",
+        items: ["ant-favola"] },
       { k: "2 · Storia: Sparta, seconda parte", d: "La vita dello spartiate, chi governa (rhétra di Licurgo), le donne",
         items: ["sto7-sintesi-html"] }
     ]
@@ -46,7 +47,8 @@ window.VERIFICHE = [
     what:    "Antologia e scienze motorie",
     when:    "piano di domenica 6",
     steps: [
-      { k: "1 · Antologia", d: "Fai gli esercizi a p. 136" },
+      { k: "1 · Antologia", d: "Fai gli esercizi a p. 136",
+        items: ["ant-favola"] },
       { k: "2 · Scienze motorie", d: "Prima lettura della scheda: assi, piani, atteggiamenti, posizioni, movimenti",
         items: ["sm-scheda"] }
     ]

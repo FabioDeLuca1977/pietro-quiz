@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La favola: il topo di campagna e il topo di città</title>
+<style>
+:root { --acc:#0f766e; --ink:#1b1b1b; --soft:#e7f5f3; --hint:#fff6dd; --blue:#1d4ed8; }
+* { box-sizing:border-box; }
+body { margin:0; background:#e6f1ef; color:var(--ink); font:19px/1.55 "Segoe UI", system-ui, Arial, sans-serif; }
+main { max-width:560px; margin:0 auto; min-height:100svh; padding:12px 16px 90px; }
+.top { display:flex; justify-content:space-between; font-size:14px; color:#555; }
+.progress { height:8px; background:#c9e4e0; border-radius:6px; margin:8px 0 12px; overflow:hidden; }
+.bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+.card { display:none; background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.card.on { display:block; }
+.lab { font-size:13px; font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:.04em; }
+h1 { font-size:23px; margin:4px 0 10px; }
+.box { background:var(--soft); border-left:5px solid var(--acc); border-radius:8px; padding:8px 12px; margin:8px 0; }
+.noi { color:var(--blue); }
+table { border-collapse:collapse; width:100%; margin:8px 0; font-size:17px; }
+td, th { border:1px solid #c9e4e0; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:var(--soft); }
+details { background:var(--hint); border-radius:8px; padding:6px 10px; margin:6px 0; font-size:17px; }
+summary { cursor:pointer; font-weight:600; }
+ol { padding-left:24px; } li { margin:8px 0; }
+.nav { position:fixed; left:0; right:0; bottom:0; display:flex; gap:10px; justify-content:center; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:#e6f1efee; }
+.nav button { font:inherit; font-size:17px; padding:10px 22px; border-radius:12px; border:0; background:var(--acc); color:#fff; min-width:130px; }
+.nav button.sec { background:#c9e4e0; color:#1b1b1b; }
+</style>
+</head>
+<body><main>
+<div class="top"><span>📖 Antologia · la favola</span><span id="count"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+
+<section class="card">
+<div class="lab">Parti da qui</div>
+<h1>La conosci già</h1>
+<p>La volpe e l'uva, la cicala e la formica, il lupo e l'agnello: sono <b>favole</b>. Le hai sentite da piccolo.</p>
+<p>Il compito per mercoledì 9: leggere <b>«Il topo di campagna e il topo di città»</b> di Esopo (p. 135) e fare gli esercizi di p. 136.</p>
+<p>Libro «Tutti i sogni del mondo – Narrativa», cap. 2 «La favola», pp. 133-136.</p>
+</section>
+
+<section class="card">
+<div class="lab">La regola · p. 133</div>
+<h1>Che cos'è la favola</h1>
+<div class="box">La favola è un <b>testo narrativo breve</b> che mira a <b>educare</b> chi legge attraverso un <b>insegnamento morale</b>. Si chiama anche <b>exemplum</b> («esempio») o <b>apologo</b>.</div>
+<ul>
+<li>I protagonisti sono di solito <b>animali «umanizzati»</b>: hanno i comportamenti, i vizi e le virtù degli esseri umani.</li>
+<li>Vuole dare <b>insegnamenti universali</b>: per questo è ambientata in <b>tempi e luoghi indefiniti</b>.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="lab">Le caratteristiche · pp. 133-134</div>
+<h1>Le 4 caratteristiche (secondo Fedro)</h1>
+<table>
+<tr><td><b>fa ridere</b></td><td>ha sempre una certa <b>leggerezza</b>, anche quando la storia è triste</td></tr>
+<tr><td><b>è sapiente, utile alla vita</b></td><td>ha uno <b>scopo educativo</b>; la spiegazione finale si chiama <b>morale</b> (esplicita o implicita)</td></tr>
+<tr><td><b>parlano alberi e bestie</b></td><td>protagonisti animali, piante, oggetti: <b>simboli</b> di vizi e virtù (il leone = la forza, la volpe = l'astuzia, il pavone = la vanità); niente approfondimento psicologico</td></tr>
+<tr><td><b>è un gioco di fantasia e di poesia</b></td><td><b>testo fantastico</b>, semplice e molto breve; di solito <b>in versi</b></td></tr>
+</table>
+</section>
+
+<section class="card">
+<div class="lab">La favola nel tempo · p. 134</div>
+<h1>Gli autori</h1>
+<table>
+<tr><td><b>Esopo</b></td><td>greco, VI sec. a.C.: il primo a fare della favola un genere letterario</td></tr>
+<tr><td><b>Fedro</b></td><td>latino, I sec. d.C.: riprende Esopo</td></tr>
+<tr><td><b>Leon Battista Alberti</b></td><td>1404-1472: cento brevi favole in latino</td></tr>
+<tr><td><b>Jean de La Fontaine</b></td><td>francese, XVII sec.: critica la corte di Luigi XIV</td></tr>
+<tr><td><b>Trilussa</b></td><td>1871-1950: favole in romanesco, con una morale «moderna»</td></tr>
+<tr><td><b>Gianni Rodari</b></td><td>1920-1980: «Favole al telefono»</td></tr>
+</table>
+</section>
+
+<section class="card">
+<div class="lab">Il testo · p. 135</div>
+<h1>Il topo di campagna e il topo di città</h1>
+<p>Leggi la favola sul libro, a p. 135. È in versi, 30 righe. Prima di leggere, guarda le due note del libro:</p>
+<div class="box"><b>meni</b> = conduci · <b>meco</b> = con me<br><b>tosto</b> = qui vuol dire «subito, presto»</div>
+<p class="noi">👉 Mentre leggi, segna con due colori le parole che parlano del topo di campagna e quelle che parlano del topo di città: ti serve per l'esercizio 7.</p>
+</section>
+
+<section class="card">
+<div class="lab">Chiavi di lettura · p. 136</div>
+<h1>Il messaggio</h1>
+<ul>
+<li><b>Chi si accontenta gode</b>: la favola loda una <b>vita serena</b>, «senza timore», lontana dai «batticuori». È un invito a <b>vivere felici con poco</b>.</li>
+<li>Nelle <b>versioni successive</b> (Orazio, Fedro, La Fontaine, Trilussa, perfino Walt Disney nel 1936) conta anche un'altra cosa: in città c'è il lusso, ma si corrono grossi rischi.</li>
+<li>Le coppie da ricordare: <b>paura / serenità</b>, <b>semplicità / lusso</b>, <b>città / campagna</b>.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="lab">Esercizi · Scopri</div>
+<h1>Esercizi 1-5</h1>
+<ol>
+<li><b>Ostento</b>: che cosa vuol dire? <details><summary>💡 Suggerimento</summary>Rileggi il verso 9: che cosa fa l'ospite con il suo cibo? Se serve, usa il vocabolario.</details></li>
+<li>Cibo di città e cibo di campagna. <details><summary>💡 Suggerimento</summary>Fai due liste: versi 4 e 26 (campagna), versi 9-10 (città).</details></li>
+<li>Perché escono dalle buche la prima volta? <details><summary>💡 Suggerimento</summary>Guarda i versi 17-18: «per via di…».</details></li>
+<li>Le due reazioni del topo di campagna al cibo di città. <details><summary>💡 Suggerimento</summary>Una all'inizio (versi 11-12), una alla fine (versi 21-27).</details></li>
+<li>«Passa sopra all'appetito». <details><summary>💡 Suggerimento</summary>Ha fame, eppure che cosa decide di fare?</details></li>
+</ol>
+</section>
+
+<section class="card">
+<div class="lab">Esercizi · Interpreta</div>
+<h1>Esercizi 6-7</h1>
+<ol start="6">
+<li>Perché la vita del topo di campagna è «da formica»? <details><summary>💡 Suggerimento</summary>Pensa a come vive la formica nell'altra favola che conosci: lavora, mangia poco, senza lusso.</details></li>
+<li>Le parole del topo di campagna e quelle del topo di città. <details><summary>💡 Suggerimento</summary>Usa le due liste di colori che hai fatto leggendo. Poi chiediti: che tipo è ciascuno dei due?</details></li>
+</ol>
+</section>
+
+<section class="card">
+<div class="lab">Esercizi · Analizza</div>
+<h1>Esercizi 8-13</h1>
+<ol start="8">
+<li>Lo spazio: determinato o indeterminato? <details><summary>💡 Suggerimento</summary><span class="noi">👉 Ci sono nomi di luoghi precisi, o solo «la campagna» e «la città»?</span> Ricorda la regola: le favole sono ambientate in luoghi indefiniti.</details></li>
+<li>Come sono introdotte le parole dei personaggi? <details><summary>💡 Suggerimento</summary>Cerca le «» nel testo. Ripassa i tipi di discorso (diretto, indiretto) negli strumenti di analisi del testo.</details></li>
+<li>Dove la voce narrante è «palese»? <details><summary>💡 Suggerimento</summary>Voce palese = chi racconta commenta. Guarda gli ultimi tre versi.</details></li>
+<li>Dove sta la morale? Esplicita o implicita? <details><summary>💡 Suggerimento</summary>Esplicita = scritta chiaramente nel testo. Guarda di nuovo la fine.</details></li>
+<li>Ci sono esseri umani? Che ruolo hanno? <details><summary>💡 Suggerimento</summary>Chi entra all'improvviso nella stanza?</details></li>
+<li>Il vizio e la virtù della favola. <details><summary>💡 Suggerimento</summary>Pensa alle coppie delle «Chiavi di lettura»: lusso / semplicità, paura / serenità.</details></li>
+</ol>
+</section>
+
+<section class="card">
+<div class="lab">E tu? · Esercizio 14</div>
+<h1>Scrivi una favola</h1>
+<p>Scegli un vizio o una virtù e scrivi una favola breve.</p>
+<details><summary>💡 Come fare</summary>
+<ol>
+<li>Scegli il vizio o la virtù (per esempio la pigrizia, il coraggio).</li>
+<li>Scegli due animali che lo rappresentano.</li>
+<li>Una situazione semplice, in un luogo e un tempo indefiniti.</li>
+<li>Alla fine, la morale in una frase: «La favola insegna che…».</li>
+</ol></details>
+</section>
+
+<section class="card">
+<div class="lab">Finito</div>
+<h1>Rispondi a voce</h1>
+<ol>
+<li>Che cos'è una favola? Che cos'è la morale?</li>
+<li>Chi è Esopo? Chi è Fedro?</li>
+<li>Che cosa insegna la favola dei due topi?</li>
+</ol>
+</section>
+
+<div class="nav"><button class="sec" id="prev" type="button">← Indietro</button><button id="next" type="button">Avanti →</button></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];let i=0;
+const bar=document.getElementById('bar'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(){cards.forEach((c,k)=>c.classList.toggle('on',k===i));bar.style.width=((i+1)/cards.length*100)+'%';count.textContent=(i+1)+' / '+cards.length;prev.disabled=i===0;next.textContent=i===cards.length-1?'Ricomincia':'Avanti →';window.scrollTo(0,0);}
+prev.onclick=()=>{if(i>0){i--;show();}};next.onclick=()=>{i=i===cards.length-1?0:i+1;show();};
+show();
+</script>
+</body></html>
