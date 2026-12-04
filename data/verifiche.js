@@ -107,6 +107,27 @@ window.VERIFICHE = [
     ]
   },
   {
+    id:      "fis-verifica-17",
+    from:    "2026-12-10",
+    subject: "fisica",
+    date:    "2026-12-17",
+    title:   "Fisica: verifica scritta",
+    what:    "Misure di una grandezza fisica e incertezza di misura (cap. 2 fino a p. 59)",
+    when:    "giovedì 17 dicembre",
+    steps: [
+      { k: "Venerdì 11", d: "Slide da 1 a metà: strumenti, portata, sensibilità, errori. Poi le domande ✋",
+        items: ["fis-slide-m1"] },
+      { k: "Sabato 12", d: "Valore medio ed errore assoluto. Rifai l'esercizio 26 senza aiuti",
+        items: ["fis-html-m1", "fis-es-p73"] },
+      { k: "Lunedì 14", d: "Cifre significative e come si scrive una misura. Rifai il 20",
+        items: ["fis-html-m1", "fis-es-p73"] },
+      { k: "Martedì 15", d: "Incertezza relativa e percentuale. Rifai il 29 e il 19",
+        items: ["fis-html-m1", "fis-es-p73"] },
+      { k: "Mercoledì 16", d: "Con il tutor: fatti interrogare su tutto il capitolo e guarda il voto",
+        items: ["fis-interr-m1"] }
+    ]
+  },
+  {
     id:      "fis-cap2",
     subject: "fisica",
     date:    "2026-12-03",

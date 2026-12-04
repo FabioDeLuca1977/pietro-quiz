@@ -283,6 +283,7 @@ window.REVIEW = [
     "icon": "📐",
     "color": "#7c3aed",
     "items": [
+      { "id": "geo-isoscele", "topic": "Geometria · cap. G2 Triangoli", "title": "📐 Il triangolo isoscele: teoremi e dimostrazioni", "html": "ripasso/geometria-triangolo-isoscele.html", "pages": "Matematica multimediale.blu, §4 pp. G57-G59: le parole, il teorema e l'inverso passo per passo, bisettrice = mediana = altezza" },
       {
         "id": "vid-p01",
         "topic": "Inizia da qui",

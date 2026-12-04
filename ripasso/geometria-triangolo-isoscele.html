@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geometria: il triangolo isoscele</title>
+<style>
+:root { --acc:#7c3aed; --ink:#1b1b1b; --soft:#f1eafe; --hint:#fff6dd; --blue:#1d4ed8; --th:#fffbe6; }
+* { box-sizing:border-box; }
+body { margin:0; background:#ece6f8; color:var(--ink); font:19px/1.55 "Segoe UI", system-ui, Arial, sans-serif; }
+main { max-width:560px; margin:0 auto; min-height:100svh; padding:12px 16px 90px; }
+.top { display:flex; justify-content:space-between; font-size:14px; color:#555; }
+.progress { height:8px; background:#d9cdf3; border-radius:6px; margin:8px 0 12px; overflow:hidden; }
+.bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+.card { display:none; background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.card.on { display:block; }
+.lab { font-size:13px; font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:.04em; }
+h1 { font-size:23px; margin:4px 0 10px; }
+.box { background:var(--soft); border-left:5px solid var(--acc); border-radius:8px; padding:8px 12px; margin:8px 0; }
+.th { background:var(--th); border:2px solid #e9c46a; border-radius:8px; padding:8px 12px; margin:8px 0; }
+.th b.t { color:#b45309; font-size:14px; letter-spacing:.04em; }
+.noi { color:var(--blue); }
+details { background:var(--hint); border-radius:8px; padding:6px 10px; margin:6px 0; font-size:17px; }
+summary { cursor:pointer; font-weight:600; }
+ol, ul { padding-left:24px; } li { margin:6px 0; }
+svg { display:block; margin:6px auto; max-width:100%; }
+.nav { position:fixed; left:0; right:0; bottom:0; display:flex; gap:10px; justify-content:center; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:#ece6f8ee; }
+.nav button { font:inherit; font-size:17px; padding:10px 22px; border-radius:12px; border:0; background:var(--acc); color:#fff; min-width:130px; }
+.nav button.sec { background:#d9cdf3; color:#1b1b1b; }
+</style>
+</head>
+<body><main>
+<div class="top"><span>📐 Geometria · cap. G2</span><span id="count"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+
+<section class="card">
+<div class="lab">Parti da qui · p. G52</div>
+<h1>Lo sai già riconoscere</h1>
+<p>Rispetto ai lati, un triangolo è:</p>
+<ul>
+<li><b>equilatero</b>: tre lati congruenti;</li>
+<li><b>isoscele</b>: due lati congruenti;</li>
+<li><b>scaleno</b>: nessun lato congruente.</li>
+</ul>
+<p>Un equilatero è anche isoscele: ha tre coppie di lati congruenti.</p>
+<p>Oggi studi il <b>triangolo isoscele</b>: libro di matematica, cap. G2, <b>§4, pp. G57-G59</b>. Il 26 novembre in classe è stato dimostrato un teorema sul triangolo isoscele.</p>
+</section>
+
+<section class="card">
+<div class="lab">Le parole · p. G57</div>
+<h1>Come si chiamano le parti</h1>
+<svg viewBox="0 0 300 150" width="300" aria-label="triangolo isoscele ABC con vertice B">
+<polygon points="30,130 150,30 270,130" fill="#f1eafe" stroke="#7c3aed" stroke-width="3"/>
+<text x="18" y="146" font-size="16">A</text><text x="145" y="22" font-size="16">B</text><text x="272" y="146" font-size="16">C</text>
+<text x="40" y="78" font-size="13" fill="#b45309">lato obliquo</text><text x="196" y="78" font-size="13" fill="#b45309">lato obliquo</text>
+<text x="132" y="146" font-size="13" fill="#b45309">base</text>
+</svg>
+<ul>
+<li><b>lati obliqui</b>: i due lati congruenti (AB e BC);</li>
+<li><b>base</b>: l'altro lato (AC);</li>
+<li><b>angoli alla base</b>: gli angoli vicini alla base (A e C);</li>
+<li><b>angolo al vertice</b>: l'altro angolo (B).</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="lab">Ripasso · pp. G54-G56</div>
+<h1>Ti servono i primi due criteri</h1>
+<div class="box"><b>Primo criterio</b> (il libro lo chiama postulato, il prof dice assioma): due triangoli sono congruenti se hanno ordinatamente congruenti <b>due lati e l'angolo compreso</b> fra di essi.</div>
+<div class="box"><b>Secondo criterio</b> (teorema): due triangoli sono congruenti se hanno ordinatamente congruenti <b>un lato e i due angoli adiacenti</b> al lato.</div>
+<p class="noi">👉 Li hai già studiati per l'interrogazione di novembre.</p>
+</section>
+
+<section class="card">
+<div class="lab">Teorema · p. G57</div>
+<h1>Il teorema del triangolo isoscele</h1>
+<div class="th"><b class="t">TEOREMA</b><br>Un triangolo isoscele ha gli <b>angoli alla base congruenti</b>.</div>
+<p><b>Ipotesi:</b> AB ≅ BC &nbsp;&nbsp; <b>Tesi:</b> angolo A ≅ angolo C</p>
+<p>Prova a costruire tu la dimostrazione, un passo alla volta:</p>
+<details><summary>💡 1 · Che cosa tracciamo?</summary>La <b>bisettrice BP</b> dell'angolo al vertice B. Così il triangolo si divide in due triangoli: ABP e BPC.</details>
+<details><summary>💡 2 · Che cosa hanno di congruente ABP e BPC?</summary>
+<ul><li>AB ≅ BC perché ABC è isoscele (ipotesi);</li>
+<li>BP in comune;</li>
+<li>angolo ABP ≅ angolo PBC perché BP è bisettrice di B.</li></ul></details>
+<details><summary>💡 3 · Quale criterio?</summary>Due lati e l'angolo compreso: il <b>primo criterio</b>. Quindi i triangoli sono congruenti e in particolare <b>angolo A ≅ angolo C</b>.</details>
+</section>
+
+<section class="card">
+<div class="lab">Teorema inverso · p. G57</div>
+<h1>E al contrario?</h1>
+<div class="th"><b class="t">TEOREMA</b><br>Se un triangolo ha <b>due angoli congruenti</b>, allora è <b>isoscele</b>.</div>
+<p><b>Ipotesi:</b> angolo A ≅ angolo C &nbsp;&nbsp; <b>Tesi:</b> AB ≅ BC</p>
+<details><summary>💡 1 · Che cosa tracciamo?</summary>Le bisettrici <b>AS</b> e <b>CT</b> degli angoli A e C.</details>
+<details><summary>💡 2 · Primi due triangoli: ATC e ASC</summary>AC in comune; angolo TAC ≅ angolo SCA per ipotesi; angolo ACT ≅ angolo SAC perché metà di angoli congruenti. Secondo criterio: sono congruenti, quindi AS ≅ CT e angolo ATC ≅ angolo ASC.</details>
+<details><summary>💡 3 · Altri due triangoli: ABS e CTB</summary>AS ≅ CT (passo 2); angolo BAS ≅ angolo BCT perché metà di angoli congruenti; angolo ASB ≅ angolo BTC perché supplementari di angoli congruenti. Secondo criterio: sono congruenti, quindi <b>AB ≅ BC</b>.</details>
+<p class="noi">👉 Questa è più lunga: basta capire l'idea (due volte il secondo criterio).</p>
+</section>
+
+<section class="card">
+<div class="lab">Necessario e sufficiente · p. G58</div>
+<h1>I due teoremi insieme</h1>
+<div class="th"><b class="t">TEOREMA</b><br>Affinché un triangolo sia isoscele è <b>necessario e sufficiente</b> che abbia due angoli congruenti.</div>
+<p>Si dice anche: un triangolo è isoscele <b>se e solo se</b> ha due angoli congruenti.</p>
+<ul>
+<li><b>Condizione sufficiente</b>: «se A, allora B». Es.: se Marco è nato a Roma, allora è nato in Italia.</li>
+<li><b>Condizione necessaria</b>: «solo se A, allora B». Es.: solo se il treno è in orario, Anna arriverà in tempo a scuola.</li>
+<li><b>Necessaria e sufficiente</b>: «se e solo se A, allora B».</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="lab">Bisettrice, mediana, altezza · p. G59</div>
+<h1>Tre segmenti in uno</h1>
+<p>Nella dimostrazione del teorema abbiamo visto che ABP ≅ BPC. Da qui:</p>
+<ul>
+<li>AP ≅ PC, quindi BP è anche <b>mediana</b> di AC;</li>
+<li>gli angoli in P sono congruenti e adiacenti: ognuno è retto, quindi BP è anche <b>altezza</b>.</li>
+</ul>
+<div class="th"><b class="t">TEOREMA</b><br>In un triangolo isoscele la <b>bisettrice dell'angolo al vertice</b> è anche <b>mediana</b> e <b>altezza</b> relativa alla base.</div>
+<div class="box"><b>Triangolo equilatero</b>: è equilatero se e solo se è <b>equiangolo</b> (tre angoli congruenti). Ogni bisettrice è anche mediana e altezza.</div>
+</section>
+
+<section class="card">
+<div class="lab">Finito</div>
+<h1>Rispondi a voce</h1>
+<ol>
+<li>Che cosa dice il teorema del triangolo isoscele? Quali sono ipotesi e tesi?</li>
+<li>Che cosa tracci per dimostrarlo, e quale criterio usi?</li>
+<li>Che cosa vuol dire «isoscele se e solo se ha due angoli congruenti»?</li>
+</ol>
+<p class="noi">👉 Prova a fare la dimostrazione alla lavagna o su un foglio, senza guardare: disegno, ipotesi, tesi, passaggi.</p>
+</section>
+
+<div class="nav"><button class="sec" id="prev" type="button">← Indietro</button><button id="next" type="button">Avanti →</button></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];let i=0;
+const bar=document.getElementById('bar'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(){cards.forEach((c,k)=>c.classList.toggle('on',k===i));bar.style.width=((i+1)/cards.length*100)+'%';count.textContent=(i+1)+' / '+cards.length;prev.disabled=i===0;next.textContent=i===cards.length-1?'Ricomincia':'Avanti →';window.scrollTo(0,0);}
+prev.onclick=()=>{if(i>0){i--;show();}};next.onclick=()=>{i=i===cards.length-1?0:i+1;show();};
+show();
+</script>
+</body></html>
