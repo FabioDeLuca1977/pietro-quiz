@@ -3,37 +3,100 @@
 //  «Verifiche in arrivo»: in cima alla home, una scheda per ogni verifica
 //  o interrogazione, con il ripasso e gli esercizi in ordine.
 //  - date: il giorno della verifica (la scheda sparisce il giorno dopo);
+//  - from: (facoltativo) la scheda compare solo da questo giorno;
 //    senza date resta finché non si toglie da qui
 //  - steps: passi in ordine; items = id di data/ripasso.js, tests = id dei quiz
 // ============================================================
 
 window.VERIFICHE = [
   {
-    id:      "arte-creta",
-    subject: "arte",
+    id:      "piano-4",
+    subject: "storia",
     date:    "2026-12-04",
-    title:   "Interrogazione di arte",
-    what:    "Arte cicladica e cretese, pp. 48-55 senza Micene; ripassare l'arte egizia (pp. 20-36)",
-    when:    "venerdì 4 dicembre, prima ora",
+    title:   "📅 Il piano · venerdì 4",
+    what:    "Due cose brevi, 15 minuti l'una",
+    when:    "piano di venerdì 4",
     steps: [
-      { k: "1 · La mappa", d: "Cicladi e Creta su una pagina, Egizi sull'altra: gira i rami e prova a ridirli",
-        items: ["arte-mappa-html", "arte-mappa-pdf"] },
-      { k: "2 · La sintesi", d: "Un blocco alla volta, con le 3 domande a voce alla fine di ogni parte",
-        items: ["arte-sintesi-html", "arte-sintesi-pdf"] },
-      { k: "3 · Con il tutor", d: "Fatti interrogare. Allenati a presentare un'opera: titolo, data, materiale, che cosa rappresenta, come è fatta",
-        items: ["arte-tutor"] },
-      { k: "Disegno", d: "Porta il materiale da disegno e completa il pentagono nella Tavola 01 (libro p. 50, lato 5 cm)." }
+      { k: "1 · Storia: Sparta, prima parte", d: "Leggi solo la prima pagina della sintesi: perché sappiamo poco, come nasce Sparta, i tre gruppi sociali",
+        items: ["sto7-sintesi-html"] },
+      { k: "2 · Arte: la mappa", d: "10 minuti sulla mappa con le foto: guarda un ramo, coprilo, ridillo",
+        items: ["arte-mappa-html"] }
     ]
   },
   {
-    id:      "en-wordlist",
-    subject: "inglese",
-    date:    "2026-12-04",
-    title:   "Inglese: word list",
-    what:    "Studiare e completare la word list di p. 146 (tradurre i vocaboli) + esercizio n. 1",
-    when:    "per venerdì 4 dicembre",
+    id:      "piano-5",
+    from:    "2026-12-05",
+    subject: "storia",
+    date:    "2026-12-05",
+    title:   "📅 Il piano · sabato 5",
+    what:    "Antologia e Sparta",
+    when:    "piano di sabato 5",
     steps: [
-      { k: "Sul libro", d: "Word list di p. 146: scrivi la traduzione di ogni parola, poi fai l'esercizio 1. Ripeti le parole a voce: copri la colonna dell'italiano e prova a dirle." }
+      { k: "1 · Antologia", d: "Leggi il brano a p. 135. Solo lettura, niente esercizi" },
+      { k: "2 · Storia: Sparta, seconda parte", d: "La vita dello spartiate, chi governa (rhétra di Licurgo), le donne",
+        items: ["sto7-sintesi-html"] }
+    ]
+  },
+  {
+    id:      "piano-6",
+    from:    "2026-12-06",
+    subject: "scienze motorie",
+    date:    "2026-12-06",
+    title:   "📅 Il piano · domenica 6",
+    what:    "Antologia e scienze motorie",
+    when:    "piano di domenica 6",
+    steps: [
+      { k: "1 · Antologia", d: "Fai gli esercizi a p. 136" },
+      { k: "2 · Scienze motorie", d: "Prima lettura della scheda: assi, piani, atteggiamenti, posizioni, movimenti",
+        items: ["sm-scheda"] }
+    ]
+  },
+  {
+    id:      "piano-7",
+    from:    "2026-12-07",
+    subject: "storia",
+    date:    "2026-12-07",
+    title:   "📅 Il piano · lunedì 7",
+    what:    "Epica e Sparta con il tutor",
+    when:    "piano di lunedì 7",
+    steps: [
+      { k: "1 · Epica", d: "Esercizi a p. 115, n. 10, 11 e 12" },
+      { k: "2 · Storia con il tutor", d: "ChatGPT con la voce: «Interrogazione», pezzo 11 (Sparta)",
+        items: ["sto7-tutor"] }
+    ]
+  },
+  {
+    id:      "piano-8",
+    from:    "2026-12-08",
+    subject: "fisica",
+    date:    "2026-12-08",
+    title:   "📅 Il piano · martedì 8",
+    what:    "Epica, Sparta a voce, fisica",
+    when:    "piano di martedì 8",
+    steps: [
+      { k: "1 · Epica", d: "Esercizi a p. 115, n. 13 e 14" },
+      { k: "2 · Storia a voce", d: "Le 3 domande di Sparta alla fine della sintesi, senza guardare",
+        items: ["sto7-sintesi-html"] },
+      { k: "3 · Fisica (se c'è tempo)", d: "Esercizi di p. 73: n. 19, 20, 26, 29 (sono per giovedì)",
+        items: ["fis-slide-m1"] }
+    ]
+  },
+  {
+    id:      "piano-9",
+    from:    "2026-12-09",
+    subject: "storia",
+    date:    "2026-12-09",
+    title:   "📅 Il piano · mercoledì 9",
+    what:    "Per giovedì 10: Atene, verbi, scienze motorie",
+    when:    "piano di mercoledì 9",
+    steps: [
+      { k: "Mattina", d: "5 minuti: ripassa Sparta prima di uscire",
+        items: ["sto7-sintesi-html"] },
+      { k: "1 · Storia: Atene fino a Solone", d: "pp. 191-195: leggi la seconda parte della sintesi",
+        items: ["sto7-sintesi-html"] },
+      { k: "2 · Grammatica", d: "p. 192 del libro di geostoria, paragrafo «I meteci»: sottolinea i verbi e analizzali (infinito, modo, tempo, persona, numero, transitivo o intransitivo, verbi di servizio)" },
+      { k: "3 · Scienze motorie", d: "Ripassa la scheda e rispondi alle 3 domande finali: domani c'è la verifica",
+        items: ["sm-scheda"] }
     ]
   },
   {

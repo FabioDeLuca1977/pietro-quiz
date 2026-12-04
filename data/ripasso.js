@@ -696,6 +696,14 @@ window.REVIEW = [
     ]
   },
   {
+    "subject": "scienze motorie",
+    "icon": "🏃",
+    "color": "#c2410c",
+    "items": [
+      { "id": "sm-scheda", "topic": "Verifica di giovedì 10 dicembre", "title": "🏃 Il linguaggio delle scienze motorie: la scheda", "html": "ripasso/scienze-motorie-linguaggio.html", "pages": "Assi, piani, atteggiamenti, posizioni, movimenti, ossa e muscoli (dalle slide del prof)" }
+    ]
+  },
+  {
     "subject": "arte",
     "icon": "🏛️",
     "color": "#b45309",

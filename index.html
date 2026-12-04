@@ -1295,7 +1295,7 @@ function openRipasso(subj) {
 // ═══════════════════════════════════════════════════════
 function verList() {
   const today = new Date(); today.setHours(0, 0, 0, 0);
-  return (window.VERIFICHE || []).filter(v => !v.date || new Date(v.date + 'T23:59:59') >= today)
+  return (window.VERIFICHE || []).filter(v => (!v.date || new Date(v.date + 'T23:59:59') >= today) && (!v.from || new Date(v.from + 'T00:00:00') <= today))
     .sort((a, b) => (a.date || '9') < (b.date || '9') ? -1 : 1);
 }
 function verSubj(v) { return (window.QUIZ_REGISTRY || []).find(s => s.subject === v.subject) || { subject:v.subject, subjectColor:DEF_ACC, subjectIcon:'📌' }; }

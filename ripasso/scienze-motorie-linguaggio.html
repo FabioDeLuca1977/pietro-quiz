@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Il linguaggio delle scienze motorie</title>
+<style>
+:root { --acc:#c2410c; --ink:#1b1b1b; --soft:#fff1e8; --hint:#fff6dd; --blue:#1d4ed8; }
+* { box-sizing:border-box; }
+body { margin:0; background:#fbeee6; color:var(--ink); font:19px/1.55 "Segoe UI", system-ui, Arial, sans-serif; }
+main { max-width:560px; margin:0 auto; min-height:100svh; padding:12px 16px 90px; }
+.top { display:flex; justify-content:space-between; font-size:14px; color:#555; }
+.progress { height:8px; background:#f1d5c4; border-radius:6px; margin:8px 0 12px; overflow:hidden; }
+.bar { height:100%; width:0; background:var(--acc); transition:width .2s; }
+.card { display:none; background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.card.on { display:block; }
+.lab { font-size:13px; font-weight:700; color:var(--acc); text-transform:uppercase; letter-spacing:.04em; }
+h1 { font-size:23px; margin:4px 0 10px; }
+.box { background:var(--soft); border-left:5px solid var(--acc); border-radius:8px; padding:8px 12px; margin:8px 0; }
+.noi { color:var(--blue); }
+table { border-collapse:collapse; width:100%; margin:8px 0; font-size:17px; }
+td, th { border:1px solid #f1d5c4; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:var(--soft); }
+details { background:var(--hint); border-radius:8px; padding:6px 10px; margin:8px 0; }
+summary { cursor:pointer; font-weight:600; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+.chips span { background:var(--soft); border-radius:20px; padding:3px 10px; font-size:16px; }
+ol { padding-left:22px; } li { margin:5px 0; }
+.nav { position:fixed; left:0; right:0; bottom:0; display:flex; gap:10px; justify-content:center; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:#fbeee6ee; }
+.nav button { font:inherit; font-size:17px; padding:10px 22px; border-radius:12px; border:0; background:var(--acc); color:#fff; min-width:130px; }
+.nav button.sec { background:#f1d5c4; color:#1b1b1b; }
+</style>
+</head>
+<body><main>
+<div class="top"><span>🏃 Scienze motorie</span><span id="count"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+
+<section class="card">
+<div class="lab">Parti da qui</div>
+<h1>Lo fai già in palestra</h1>
+<p>Quando il prof dice «sdraiati a pancia in su» o «alza il braccio di lato», usa parole precise. Questa scheda ti dà quei nomi.</p>
+<p>Viene dalle slide del prof «Il linguaggio delle scienze motorie». Verifica: <b>giovedì 10 dicembre</b>.</p>
+<p class="noi">👉 Le figure (posizioni, ossa, muscoli) guardale sulle slide del prof: qui ci sono i nomi.</p>
+</section>
+
+<section class="card">
+<div class="lab">Slide 3</div>
+<h1>I tre assi</h1>
+<p>Servono per capire l'orientamento del corpo nello spazio. Sono <b>tre linee immaginarie</b> che lo attraversano:</p>
+<table>
+<tr><td><b>longitudinale</b></td><td>da capo a piedi</td></tr>
+<tr><td><b>trasversale</b></td><td>da spalla a spalla</td></tr>
+<tr><td><b>sagittale</b></td><td>dal petto al dorso</td></tr>
+</table>
+</section>
+
+<section class="card">
+<div class="lab">Slide 3</div>
+<h1>I tre piani</h1>
+<p>Dove gli assi si incontrano si formano <b>tre piani</b> immaginari che dividono il corpo:</p>
+<table>
+<tr><th>Piano</th><th>Formato da</th><th>Divide in</th></tr>
+<tr><td><b>frontale</b></td><td>longitudinale + trasversale</td><td>anteriore e posteriore</td></tr>
+<tr><td><b>trasverso</b></td><td>trasversale + sagittale</td><td>superiore e inferiore</td></tr>
+<tr><td><b>sagittale</b></td><td>sagittale + longitudinale</td><td>destra e sinistra</td></tr>
+</table>
+<details><summary>💡 Un trucco per ricordarli</summary><span class="noi">👉 Il piano <b>sagittale</b> taglia il corpo in destra e sinistra, come una freccia (sagitta) che ti arriva in mezzo al petto.</span></details>
+</section>
+
+<section class="card">
+<div class="lab">Slide 5</div>
+<h1>Gli atteggiamenti</h1>
+<p>Sono le posizioni che il corpo o i suoi segmenti assumono:</p>
+<table>
+<tr><td><b>lungo</b></td><td>massima distanza tra vertice (la testa) e piedi, o tra le estremità di un segmento</td></tr>
+<tr><td><b>semibreve</b></td><td>distanza media</td></tr>
+<tr><td><b>breve</b></td><td>avvicinamento massimo, fino a toccarsi</td></tr>
+</table>
+</section>
+
+<section class="card">
+<div class="lab">Slide 6</div>
+<h1>Le posizioni fondamentali</h1>
+<div class="chips">
+<span>decubito supino</span><span>decubito prono</span><span>decubito laterale</span>
+<span>corpo proteso dietro</span><span>corpo proteso avanti</span>
+<span>stazione eretta</span><span>in ginocchio</span><span>seduto</span>
+<span>quadrupedia</span><span>massima raccolta</span><span>massima squadra</span>
+</div>
+<p class="noi">👉 Guarda il disegno sulla slide 6 e prova a mettere il corpo in ogni posizione, dicendone il nome.</p>
+</section>
+
+<section class="card">
+<div class="lab">Slide 7</div>
+<h1>I movimenti (1)</h1>
+<table>
+<tr><td><b>abduzione</b></td><td>un arto si allontana dall'asse longitudinale</td></tr>
+<tr><td><b>adduzione</b></td><td>un arto si avvicina all'asse longitudinale</td></tr>
+<tr><td><b>slancio</b></td><td>passaggio rapido di un arto fra due posizioni in atteggiamento lungo; avanti, indietro, in fuori o in dentro</td></tr>
+</table>
+</section>
+
+<section class="card">
+<div class="lab">Slide 8</div>
+<h1>I movimenti (2)</h1>
+<table>
+<tr><td><b>flessione</b></td><td>un segmento passa da atteggiamento lungo a breve, quando <b>non</b> è in appoggio al suolo</td></tr>
+<tr><td><b>piegamento</b></td><td>gli arti <b>in appoggio</b> al suolo (piedi o mani) passano da lungo a breve</td></tr>
+<tr><td><b>estensione</b></td><td>un arto passa da breve a lungo, quando non è in appoggio</td></tr>
+</table>
+<details><summary>💡 Flessione o piegamento?</summary>Conta l'appoggio: se l'arto tocca il suolo è <b>piegamento</b>, se è libero è <b>flessione</b>.</details>
+</section>
+
+<section class="card">
+<div class="lab">Slide 9</div>
+<h1>I movimenti (3)</h1>
+<table>
+<tr><td><b>inclinazione</b></td><td>dalla posizione eretta a una posizione intermedia rispetto all'orizzontale</td></tr>
+<tr><td><b>torsione</b></td><td>rotazione del busto attorno all'asse longitudinale</td></tr>
+<tr><td><b>oscillazione</b></td><td>movimento pendolare di tutto o di parti del corpo in atteggiamento lungo</td></tr>
+<tr><td><b>circonduzione</b></td><td>movimento rotatorio di un arto attorno alla propria articolazione</td></tr>
+</table>
+</section>
+
+<section class="card">
+<div class="lab">Slide 10</div>
+<h1>Le principali ossa</h1>
+<p><b>Testa:</b> osso frontale, osso temporale, osso parietale, osso occipitale, mandibola.</p>
+<p><b>Colonna:</b> atlante, epistrofeo, vertebre; regione cervicale, dorsale, lombare, sacrale, coccigea.</p>
+<p><b>Tronco e spalla:</b> clavicola, sterno, coste, scapola, acromion.</p>
+<p><b>Braccio e mano:</b> omero (testa dell'omero), radio, ulna, olecrano, carpo, metacarpo, falangi.</p>
+<p><b>Bacino:</b> ileo, pube, ischio.</p>
+<p><b>Gamba e piede:</b> femore (testa del femore), condili, rotula, tibia, perone, malleolo interno ed esterno, astragalo, calcagno, tarso, metatarso, falangi.</p>
+</section>
+
+<section class="card">
+<div class="lab">Slide 11</div>
+<h1>I principali muscoli</h1>
+<p><b>Testa e collo:</b> orbicolare dell'occhio, orbicolare della bocca, massetere, sternocleidomastoideo, splenio del cranio.</p>
+<p><b>Spalle e braccia:</b> deltoide, trapezio, bicipite brachiale, tricipite brachiale, brachiale, brachioradiale.</p>
+<p><b>Petto e addome:</b> gran pettorale, piccolo pettorale, dentato anteriore, retto dell'addome, obliquo esterno e interno, trasverso.</p>
+<p><b>Schiena:</b> gran dorsale, sovraspinato, sottospinato, piccolo e grande rotondo.</p>
+<p><b>Glutei e gambe:</b> grande, medio e piccolo gluteo; quadricipite (retto femorale e vasti); sartorio; adduttore lungo; ischio-crurali (bicipite femorale, semitendinoso, semimembranoso); tricipite della sura (gastrocnemio e soleo); tibiale anteriore.</p>
+<p class="noi">👉 Non tutti saranno nella verifica: impara prima quelli che conosci già di nome (bicipite, tricipite, deltoide, pettorale, addominali, glutei, quadricipite, polpaccio).</p>
+</section>
+
+<section class="card">
+<div class="lab">Finito</div>
+<h1>Rispondi a voce</h1>
+<ol>
+<li>Quali sono i tre assi? E i tre piani?</li>
+<li>Che differenza c'è tra flessione e piegamento?</li>
+<li>Che cosa sono abduzione e adduzione?</li>
+</ol>
+<p class="noi">👉 Poi chiedi a qualcuno di dirti un movimento e fallo con il corpo.</p>
+</section>
+
+<div class="nav"><button class="sec" id="prev" type="button">← Indietro</button><button id="next" type="button">Avanti →</button></div>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];let i=0;
+const bar=document.getElementById('bar'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function show(){cards.forEach((c,k)=>c.classList.toggle('on',k===i));bar.style.width=((i+1)/cards.length*100)+'%';count.textContent=(i+1)+' / '+cards.length;prev.disabled=i===0;next.textContent=i===cards.length-1?'Ricomincia':'Avanti →';window.scrollTo(0,0);}
+prev.onclick=()=>{if(i>0){i--;show();}};next.onclick=()=>{i=i===cards.length-1?0:i+1;show();};
+show();
+</script>
+</body></html>
