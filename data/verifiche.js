@@ -81,8 +81,8 @@ window.VERIFICHE = [
         items: ["epica-contesa"] },
       { k: "2 · Storia a voce", d: "Le 3 domande di Sparta alla fine della sintesi, senza guardare",
         items: ["sto7-sintesi-html"] },
-      { k: "3 · Fisica (se c'è tempo)", d: "Esercizi di p. 73: n. 19, 20, 26, 29 (sono per giovedì)",
-        items: ["fis-slide-m1"] }
+      { k: "3 · Fisica (se c'è tempo)", d: "Esercizi di p. 73: n. 19, 20, 26, 29 (il 29 è a p. 74; sono per giovedì). Comincia dal 26",
+        items: ["fis-es-p73"] }
     ]
   },
   {
@@ -100,7 +100,9 @@ window.VERIFICHE = [
         items: ["sto7-sintesi-html"] },
       { k: "2 · Grammatica", d: "p. 192 del libro di geostoria, paragrafo «I meteci»: sottolinea i verbi e analizzali (infinito, modo, tempo, persona, numero, transitivo o intransitivo, verbi di servizio)" },
       { k: "3 · Scienze motorie", d: "Ripassa la scheda e rispondi alle 3 domande finali: domani c'è la verifica",
-        items: ["sm-scheda"] }
+        items: ["sm-scheda"] },
+      { k: "4 · Fisica", d: "Gli esercizi di p. 73-74 (n. 19, 20, 26, 29), se martedì non li hai finiti",
+        items: ["fis-es-p73"] }
     ]
   },
   {
