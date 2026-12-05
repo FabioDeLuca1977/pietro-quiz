@@ -1,6 +1,6 @@
 // ============================================================
 //  data/scienze/chimica-lezioni.js  (v1)
-//  Chimica, interrogazione del modulo (prof Flaccavento): ripasso a slide.
+//  Chimica, interrogazione del modulo: ripasso a slide.
 //  Cap. 2 pp. 40-61 e cap. 3 pp. 77-88, dalle foto del libro (20/11/2026).
 //  Tutte le pagine assegnate: 40-63, 76-88, 99.
 // ============================================================

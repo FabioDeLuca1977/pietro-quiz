@@ -143,7 +143,7 @@ window.QUIZ_BANK = window.QUIZ_BANK || {};
       explanation: "p. 82." },
     { type: "classify", q: "Che focalizzazione è? (frasi nostre)", categories: ["zero", "interna", "esterna"],
       items: [{ t: "Anna non lo sapeva, ma quel treno le avrebbe cambiato la vita.", c: 0 }, { t: "Nessuno in paese poteva immaginarlo, ma quella sera sarebbe tornato.", c: 0 },
-              { t: "Pietro sentiva il cuore battere: e se lo avessero scoperto?", c: 1 }, { t: "Dal finestrino Anna vedeva il paese allontanarsi e pensava: non tornerò più.", c: 1 },
+              { t: "Marco sentiva il cuore battere: e se lo avessero scoperto?", c: 1 }, { t: "Dal finestrino Anna vedeva il paese allontanarsi e pensava: non tornerò più.", c: 1 },
               { t: "L'uomo entrò, posò il cappello e rimase in silenzio.", c: 2 }, { t: "Si sentì un colpo alla porta. Poi più niente.", c: 2 }],
       explanation: "Zero: conosce il futuro o i pensieri di più personaggi. Interna: i pensieri di uno solo. Esterna: solo ciò che si vede e si sente." },
     { q: "Una focalizzazione interna con più punti di vista contemporaneamente è…", options: ["multipla", "fissa", "variabile", "zero"], answer: 0,

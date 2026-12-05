@@ -10,7 +10,7 @@
 //                   leggere): la trovi nel Registro di esecuzione.
 //  ACCESSO: la scheda «Utenti» (creata da  preparaUtenti ) contiene chi può
 //    entrare nel sito con il proprio codice. attivo = SI/NO; invia risultati =
-//    SI solo per chi deve comparire nel foglio (Pietro). Si gestisce dal foglio.
+//    SI solo per chi deve comparire nel foglio (lo studente). Si gestisce dal foglio.
 //  Istruzioni complete: GUIDA-PAPA.md
 // ============================================================
 
@@ -135,12 +135,12 @@ function si(v) {   // SI, sì, x, 1 oppure casella spuntata
   return v === true || /^(s[iì]|x|1|true|vero)$/i.test(String(v).trim());
 }
 
-// Da eseguire una volta: crea la scheda Utenti con Pietro e 10 codici liberi.
+// Da eseguire una volta: crea la scheda Utenti con lo studente e 10 codici liberi.
 function preparaUtenti() {
   const ss = apri();
   if (ss.getSheetByName(FOGLIO_UTENTI)) { Logger.log('La scheda Utenti esiste già: non la tocco.'); return; }
   const sh = foglio(ss, FOGLIO_UTENTI, COL_UTENTI);
-  const nome = 'Pietro';
+  const nome = 'Studente';
   const righe = [[nome, nuovoCodice(), 'SI', 'SI', '', 'i suoi risultati arrivano nel foglio']];
   for (let i = 0; i < 10; i++) righe.push(['', nuovoCodice(), 'NO', 'NO', '', 'libero: scrivi il nome e metti attivo = SI']);
   sh.getRange(2, 1, righe.length, COL_UTENTI.length).setValues(righe);

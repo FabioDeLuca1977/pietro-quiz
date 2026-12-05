@@ -1,6 +1,6 @@
 // ============================================================
 //  data/inglese/lezioni-mappe.js  (v1)
-//  Gli altri argomenti delle «Mappe per ripassare» della prof Grossi
+//  Gli altri argomenti delle «Mappe per ripassare» della prof
 //  (Mappe di sintesi Pearson, pp. 108-118). Regole dalle mappe, esempi nostri.
 //  Usa ENR di data/inglese/lezioni.js.
 // ============================================================

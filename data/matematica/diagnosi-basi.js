@@ -30,7 +30,7 @@ window.QUIZ_BANK["diagnosi-basi"] = {
       ripassa:[ {rip:"mat-7"}, {quiz:"razionali-cap2-decimali"} ] },
     { id:"assiomi", nome:"Gli assiomi", da:"il prof (sul libro si chiamano postulati, cap. G1)",
       ripassa:[ {rip:"ass-2"}, {rip:"ass-4"}, {quiz:"assiomi-g1"} ] },
-    { id:"bma",     nome:"Bisettrice, mediana, altezza", da:"il prof (quaderno di Pietro)",
+    { id:"bma",     nome:"Bisettrice, mediana, altezza", da:"il prof (quaderno dello studente)",
       ripassa:[ {rip:"bma-1"}, {quiz:"bma-1"} ] },
     { id:"criteri", nome:"Primo e secondo criterio di congruenza", da:"il prof (fuori dal libro)",
       ripassa:[ {rip:"vid-p09"}, {rip:"cri-2"}, {rip:"cri-1"}, {quiz:"criteri-1"} ] },

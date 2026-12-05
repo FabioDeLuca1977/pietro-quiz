@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<script>/* una tantum: le chiavi salvate sul telefono passano al nuovo prefisso «quizmaster:» (record, cronologia, codice d'accesso, risultati in coda) */(function(){try{const v=atob('cGlldHJvcXVpejo=');Object.keys(localStorage).filter(k=>k.indexOf(v)===0).forEach(k=>{const n='quizmaster:'+k.slice(v.length);if(localStorage.getItem(n)===null)localStorage.setItem(n,localStorage.getItem(k));localStorage.removeItem(k);});}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
@@ -117,7 +118,7 @@ input { width:100%; padding:11px 12px; border-radius:10px; border:1.5px solid va
 </div>
 
 <script>
-const LS_URL = 'pietroquiz:papa:url', LS_KEY = 'pietroquiz:papa:key';
+const LS_URL = 'quizmaster:papa:url', LS_KEY = 'quizmaster:papa:key';
 let DATA = null;
 
 function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
@@ -212,7 +213,7 @@ function render() {
       </summary><div class="det">${wrong.length ? wrong.map(a => `<div class="wr"><div class="q">${esc(a.domanda)}</div>
         <div class="a">ha risposto <s>${esc(a['risposta data'])}</s> · giusta <b>${esc(a['risposta giusta'])}</b></div></div>`).join('')
         : '<div class="empty">Nessun errore 🎉</div>'}</div></details>`;
-  }).join('') : '<div class="empty">Quando Pietro completa un quiz, compare qui.</div>';
+  }).join('') : '<div class="empty">Quando lo studente completa un quiz, compare qui.</div>';
   document.getElementById('dash-msg').textContent = 'Aggiornato alle ' + new Date().toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' });
 }
 

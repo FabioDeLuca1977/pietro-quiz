@@ -1,7 +1,7 @@
 // ============================================================
 //  data/inglese/lezioni.js  (v1)
 //  Ripasso generale di inglese a slide, da leggere sul telefono.
-//  Le regole vengono dalle schede della prof Grossi (Grammar maps pp. 108-109,
+//  Le regole vengono dalle schede della prof (Grammar maps pp. 108-109,
 //  170-171, 176-177; schede «Present simple» pp. 19-39; Loescher scheda 21);
 //  gli esempi sono scritti da noi.
 // ============================================================

@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<script>/* una tantum: le chiavi salvate sul telefono passano al nuovo prefisso «quizmaster:» (record, cronologia, codice d'accesso, risultati in coda) */(function(){try{const v=atob('cGlldHJvcXVpejo=');Object.keys(localStorage).filter(k=>k.indexOf(v)===0).forEach(k=>{const n='quizmaster:'+k.slice(v.length);if(localStorage.getItem(n)===null)localStorage.setItem(n,localStorage.getItem(k));localStorage.removeItem(k);});}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>QuizMaster — Pietro</title>
+<title>QuizMaster</title>
 <meta name="theme-color" content="#0a0a0f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -718,7 +719,7 @@ mark.rd-hl { background:#ffe27a; color:#15151d; padding:1px 3px; border-radius:3
   <div class="subj-grid" id="subj-grid"></div>
 
   <section class="hero">
-    <div class="hello">Ciao <span id="h-name">Pietro</span> <span class="wave">👋</span></div>
+    <div class="hello">Ciao <span id="h-name">Studente</span> <span class="wave">👋</span></div>
     <div class="hello-sub" id="h-sub">Cosa ripassiamo oggi?</div>
     <div class="kpis">
       <div class="kpi fire"><b id="k-streak">0</b><span>giorni di fila 🔥</span></div>
@@ -941,12 +942,12 @@ const PTS  = { fast:150, mid:100, slow:50 };
 const KEYS = ['A','B','C','D'];
 
 // Chiavi localStorage strutturate
-// best score:   pietroquiz:<materia>:<id>:v<version>:best
-// history:      pietroquiz:global:history
+// best score:   quizmaster:<materia>:<id>:v<version>:best
+// history:      quizmaster:global:history
 // Includere la versione nella chiave best rende il comportamento
 // trasparente: cambi version → nuovo record, quello vecchio resta leggibile.
-const lsKeyBest = (subj, id, ver) => `pietroquiz:${subj}:${id}:v${ver||1}:best`;
-const lsKeyHist = () => `pietroquiz:global:history`;
+const lsKeyBest = (subj, id, ver) => `quizmaster:${subj}:${id}:v${ver||1}:best`;
+const lsKeyHist = () => `quizmaster:global:history`;
 
 // ═══════════════════════════════════════════════════════
 //  STATO GLOBALE
@@ -984,10 +985,10 @@ const DEF_ACC = '#8b5cf6';
 //  Il telefono ricorda chi è entrato; a ogni apertura ricontrolla in silenzio
 //  che il codice sia ancora attivo. Senza reportUrl l'accesso è disattivato.
 // ═══════════════════════════════════════════════════════
-const LS_USER = 'pietroquiz:user';
+const LS_USER = 'quizmaster:user';
 function getUser() { try { return JSON.parse(localStorage.getItem(LS_USER)); } catch { return null; } }
 function needLogin() { return !!(window.QUIZ_CONFIG?.reportUrl) && !getUser(); }
-function studentName() { return getUser()?.nome || window.QUIZ_CONFIG?.student || 'Pietro'; }
+function studentName() { return getUser()?.nome || window.QUIZ_CONFIG?.student || 'Studente'; }
 function canReport() { const u = getUser(); return u ? !!u.invia : true; }
 
 async function askServer(code) {
@@ -1042,7 +1043,7 @@ function subjProgress(s) {
 //  MODALITÀ: «allenamento» (predefinita: niente timer, 100 punti a risposta)
 //  oppure «sfida» (timer del test e bonus velocità).
 // ═══════════════════════════════════════════════════════
-const LS_MODE = 'pietroquiz:mode';
+const LS_MODE = 'quizmaster:mode';
 function getMode() { try { return localStorage.getItem(LS_MODE) === 'sfida' ? 'sfida' : 'allenamento'; } catch { return 'allenamento'; } }
 function setMode(m) {
   try { localStorage.setItem(LS_MODE, m); } catch {}
@@ -1063,11 +1064,11 @@ function renderModeSwitch() {
 //  DOMANDE SBAGLIATE: ogni errore torna nel ripasso finché non
 //  è giusto in due giorni diversi.
 // ═══════════════════════════════════════════════════════
-const LS_WRONG = 'pietroquiz:wrong';
+const LS_WRONG = 'quizmaster:wrong';
 function loadWrong() { try { return JSON.parse(localStorage.getItem(LS_WRONG)) || {}; } catch { return {}; } }
 function saveWrong(w) { try { localStorage.setItem(LS_WRONG, JSON.stringify(w)); } catch {} }
 const DAY_GAP = 20 * 3600 * 1000;          // «un altro giorno» = almeno 20 ore dopo
-const LS_RECOV = 'pietroquiz:recovered';
+const LS_RECOV = 'quizmaster:recovered';
 function trackAnswer(q, ok, timeout) {
   if (!q || !q._tid || timeout) return;      // il tempo scaduto non è un errore di conoscenza
   const w = loadWrong(), k = q._tid + '|' + q.q, now = Date.now();
@@ -1149,7 +1150,7 @@ function startReview(subj) {
   startCustom({ id:'ripasso-' + (subj || 'tutto'), subject:subj || 'misto',
                 title:'🔁 Ripasso errori' + (subj ? ' · ' + cap(subj) : ''), tpq:25 }, list.map(x => x.q), () => startReview(subj));
 }
-const LS_INST = 'pietroquiz:install-hide';
+const LS_INST = 'quizmaster:install-hide';
 function dismissInstall() { try { localStorage.setItem(LS_INST, '1'); } catch {} document.getElementById('install').hidden = true; }
 
 function renderHome() {
@@ -1264,7 +1265,7 @@ function buildSubjects() {
 // ═══════════════════════════════════════════════════════
 //  RIPASSO: video per materia (dati in data/ripasso.js)
 // ═══════════════════════════════════════════════════════
-const LS_SEEN = 'pietroquiz:seen';
+const LS_SEEN = 'quizmaster:seen';
 function loadSeen() { try { return JSON.parse(localStorage.getItem(LS_SEEN)) || {}; } catch { return {}; } }
 function markSeen(id) { const s = loadSeen(); s[id] = 1; try { localStorage.setItem(LS_SEEN, JSON.stringify(s)); } catch {} }
 function reviewOf(subj) { return (window.REVIEW || []).find(g => g.subject === subj); }
@@ -2502,10 +2503,10 @@ function showRes() {
 //     con coda locale: se manca la rete, riprova all'apertura successiva;
 //  2) pulsante "Manda a papà" che apre WhatsApp con il riepilogo.
 // ═══════════════════════════════════════════════════════
-const LS_OUTBOX = 'pietroquiz:outbox';
+const LS_OUTBOX = 'quizmaster:outbox';
 function txt(s) { return String(s??''); }   // i testi sono sempre testo semplice
 
-const LS_CUR = 'pietroquiz:current';
+const LS_CUR = 'quizmaster:current';
 function readBox() { try { return JSON.parse(localStorage.getItem(LS_OUTBOX)) || []; } catch { return []; } }
 function writeBox(b) { try { localStorage.setItem(LS_OUTBOX, JSON.stringify(b.slice(-50))); } catch {} }
 function buildItem(completed) {
@@ -2579,8 +2580,8 @@ async function flushOutbox() {
           if (it) { it.tries = (it.tries || 0) + 1; if (it.tries < 30) { writeBox(box); break; } }
         }
         if (r && r.error) {                                 // rifiutato davvero (o troppe volte): da parte, non blocca gli altri
-          try { const bad = JSON.parse(localStorage.getItem('pietroquiz:outbox-scartati') || '[]'); bad.push({ ...item, motivo:r.error });
-                localStorage.setItem('pietroquiz:outbox-scartati', JSON.stringify(bad.slice(-20))); } catch {}
+          try { const bad = JSON.parse(localStorage.getItem('quizmaster:outbox-scartati') || '[]'); bad.push({ ...item, motivo:r.error });
+                localStorage.setItem('quizmaster:outbox-scartati', JSON.stringify(bad.slice(-20))); } catch {}
           writeBox(readBox().filter(x => x.id !== item.id)); continue;
         }
         break;                                             // occupato o risposta strana: riprova più tardi
@@ -2815,7 +2816,7 @@ function sendProg() {
 function clearHist() {
   if(!confirm('Cancellare lo storico e i record? Gli errori da ripassare restano.')) return;
   Object.keys(localStorage)
-    .filter(k => k.startsWith('pietroquiz:') && ![LS_OUTBOX, LS_USER, LS_CUR, LS_MODE, LS_INST, LS_WRONG, LS_RECOV, LS_SEEN].includes(k))
+    .filter(k => k.startsWith('quizmaster:') && ![LS_OUTBOX, LS_USER, LS_CUR, LS_MODE, LS_INST, LS_WRONG, LS_RECOV, LS_SEEN].includes(k))
     .forEach(k => localStorage.removeItem(k));
   renderHome();
 }

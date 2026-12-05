@@ -2,7 +2,7 @@
 //  data/fisica/fisica-definizioni.js  (v1)
 //  Unità 0 e Cap. 1 — Definizioni da ripetere a memoria (pagg. 1-34)
 //
-//  type:"define": Pietro scrive la definizione; il motore controlla le parole chiave.
+//  type:"define": lo studente scrive la definizione; il motore controlla le parole chiave.
 //  keys = gruppi di parole o radici: serve almeno una voce per ogni gruppo.
 //  answerText = definizione in forma breve con i termini del libro.
 //  Fonte: foto del libro di fisica, ottobre 2026.

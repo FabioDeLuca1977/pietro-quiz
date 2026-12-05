@@ -4,7 +4,7 @@
 //
 //  type:"reading": prima la scheda di ripasso, poi 20 domande.
 //  Ogni domanda ha ev = la frase della scheda da rileggere.
-//  Fonte: quaderno di Pietro (foto, 2 novembre 2026). In corsivo le parti che il prof
+//  Fonte: quaderno dello studente (foto, 2 novembre 2026). In corsivo le parti che il prof
 //  ha detto ma che sul quaderno mancano, completate con le parole del libro (cap. G1).
 // ============================================================
 

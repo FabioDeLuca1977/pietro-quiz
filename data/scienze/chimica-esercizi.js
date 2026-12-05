@@ -1,6 +1,6 @@
 // ============================================================
 //  data/scienze/chimica-esercizi.js  (v1)
-//  Test di chimica per l'interrogazione del modulo (prof Flaccavento).
+//  Test di chimica per l'interrogazione del modulo.
 //  Contenuti dal libro (cap. 2 pp. 40-61, cap. 3 pp. 77-88). I problemi
 //  numerici sono scritti da noi sullo stesso modello del libro.
 //  Nelle crocette la risposta giusta è la prima (il motore mescola).

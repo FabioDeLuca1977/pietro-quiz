@@ -1,4 +1,4 @@
-# ⚡ QuizMaster — Pietro
+# ⚡ QuizMaster
 **Schema v1.3 — liceo** · i test delle medie sono stati rimossi (restano nella cronologia git)
 
 ---
@@ -6,9 +6,9 @@
 ## 📁 Struttura repository
 
 ```
-pietro-quiz/
+quizmaster/
 ├── index.html                   ← motore  (modificare solo per nuove funzioni)
-├── papa.html                    ← pagina di papà: tentativi di Pietro (dal foglio Google)
+├── papa.html                    ← pagina di papà: tentativi dello studente (dal foglio Google)
 ├── GUIDA-PAPA.md                ← come collegare il foglio Google (una volta sola)
 ├── google-apps-script/Codice.gs ← programma da incollare nel foglio Google
 ├── README.md
@@ -37,7 +37,7 @@ musica, italiano, inglese, spagnolo.
 
 Vedi sezione **GitHub Desktop** più in basso.
 
-URL finale: `https://FabioDeLuca1977.github.io/pietro-quiz`
+URL finale: `https://FabioDeLuca1977.github.io/quizmaster`
 
 ---
 
@@ -228,24 +228,24 @@ Punti in proporzione ai passi giusti. Per i passi con risultato esatto usare una
 
 `data/ripasso.js` elenca i video per materia; i file stanno in `video/<materia>/`. Formato verticale 1080×1920, mp4.
 Ogni voce ha `id`, `title`, `file`, `dur` (secondi), `pages` e, se esiste, `test` (il test proposto a fine video).
-Il video risulta visto oltre il 90% della durata: lo stato resta sul telefono (`pietroquiz:seen`).
+Il video risulta visto oltre il 90% della durata: lo stato resta sul telefono (`quizmaster:seen`).
 
 ---
 
 ## 💾 Chiavi localStorage
 
-Tutte le chiavi iniziano con `pietroquiz:` — nessun conflitto con altri siti.
+Tutte le chiavi iniziano con `quizmaster:` — nessun conflitto con altri siti.
 
 | Chiave | Contenuto |
 |---|---|
-| `pietroquiz:<mat>:<id>:v<n>:best` | Record personale per versione del test |
-| `pietroquiz:global:history` | Array ultimi 80 quiz completati |
+| `quizmaster:<mat>:<id>:v<n>:best` | Record personale per versione del test |
+| `quizmaster:global:history` | Array ultimi 80 quiz completati |
 
 **Esempio concreto:**
 ```
-pietroquiz:scienze:misure-cap1:v1:best   → "87"
-pietroquiz:scienze:misure-cap1:v2:best   → "94"   (dopo aver aggiornato le domande)
-pietroquiz:global:history            → [{...}, {...}, ...]
+quizmaster:scienze:misure-cap1:v1:best   → "87"
+quizmaster:scienze:misure-cap1:v2:best   → "94"   (dopo aver aggiornato le domande)
+quizmaster:global:history            → [{...}, {...}, ...]
 ```
 
 Se aggiorni sostanzialmente le domande di un test → incrementa `version` →
@@ -262,25 +262,25 @@ il best score riparte da zero per quella versione, quello vecchio resta intatto.
 File → Options → Accounts → Sign in to GitHub.com
 
 ### 3. Aggiungi il progetto locale
-File → Add local repository → scegli la cartella `pietro-quiz` sul tuo computer.
+File → Add local repository → scegli la cartella `quizmaster` sul tuo computer.
 Se dice "cartella non è un repository": clicca **"create a repository"** — usa queste impostazioni:
-- Name: `pietro-quiz`
+- Name: `quizmaster`
 - Local path: la cartella dove hai salvato i file
 - ✅ Keep this code private: **NO** (deve essere pubblico per GitHub Pages)
 
 ### 4. Pubblica su GitHub
 Repository → Push origin  (o tasto "Publish repository" la prima volta)
-- Name: `pietro-quiz`
+- Name: `quizmaster`
 - ☐ Keep this code private: **lascialo deselezionato** ← importante
 
 ### 5. Attiva GitHub Pages
-Sul browser: github.com → repo `pietro-quiz` → Settings → Pages
+Sul browser: github.com → repo `quizmaster` → Settings → Pages
 - Source: Deploy from a branch
 - Branch: **main** / **(root)**
 - Save
 
 Dopo ~60 secondi appare il link verde:
-`https://FabioDeLuca1977.github.io/pietro-quiz` ✅
+`https://FabioDeLuca1977.github.io/quizmaster` ✅
 
 ---
 

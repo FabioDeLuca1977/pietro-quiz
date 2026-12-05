@@ -3,7 +3,7 @@
 //  Domande aperte come nella verifica scritta del 10 novembre:
 //  Egizi, Ebrei, Fenici, demografia. Niente voto automatico: la risposta va al
 //  foglio («DA VALUTARE») e la valuta papà; dopo la consegna compare la traccia.
-//  Tracce: dispense del prof (Remoli) prima, poi il libro (pagine indicate).
+//  Tracce: dispense del prof prima, poi il libro (pagine indicate).
 // ============================================================
 
 window.QUIZ_BANK = window.QUIZ_BANK || {};

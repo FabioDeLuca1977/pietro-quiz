@@ -1,7 +1,7 @@
 // ============================================================
 //  data/matematica/lezione-assiomi.js  (v1)
 //  Gli assiomi della geometria euclidea a slide, con un disegno per ognuno.
-//  Testo degli assiomi: quello dettato dal prof (quaderno di Pietro); in corsivo
+//  Testo degli assiomi: quello dettato dal prof (quaderno dello studente); in corsivo
 //  le parti mancanti sul quaderno, completate con le parole del libro (cap. G1).
 //  Disegni: gli stessi del PDF, ricolorati per lo sfondo scuro dell'app.
 // ============================================================

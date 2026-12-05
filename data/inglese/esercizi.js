@@ -1,6 +1,6 @@
 // ============================================================
 //  data/inglese/esercizi.js  (v1)
-//  Esercizi di inglese sugli argomenti delle schede della prof Grossi:
+//  Esercizi di inglese sugli argomenti delle schede della prof:
 //  to be, have got, plurali, articoli, possessivi, genitivo sassone,
 //  present simple, avverbi di frequenza, preposizioni di tempo,
 //  present continuous, -ing, imperativo.
@@ -139,7 +139,7 @@ window.QUIZ_BANK = window.QUIZ_BANK || {};
     { q: "Where ___ your grandparents live?", options: ["do", "does", "are", "is"], answer: 0, explanation: "your grandparents = they: do." },
     { q: "Tom ___ breakfast at 7 o'clock.", options: ["has", "has got", "have", "haves"], answer: 0, explanation: "have breakfast è un'azione: niente got; con he: has." },
     { q: "Quale frase è giusta?", options: ["She doesn't play tennis.", "She doesn't plays tennis.", "She don't play tennis.", "She not plays tennis."], answer: 0, explanation: "Con doesn't il verbo torna alla forma base." },
-    { q: "___ do you live? — In Bracciano.", options: ["Where", "When", "Who", "How often"], answer: 0, explanation: "Where = dove." },
+    { q: "___ do you live? — In Rome.", options: ["Where", "When", "Who", "How often"], answer: 0, explanation: "Where = dove." },
     { q: "___ do you go swimming? — Twice a week.", options: ["How often", "How", "What", "Where"], answer: 0, explanation: "How often = quanto spesso." },
     { q: "___ time does the film start? — At 9.", options: ["What", "When", "Which", "How"], answer: 0, explanation: "What time = a che ora." },
     T("Terza persona singolare di: watch (he …)", "watches", "-ch: -es."),

@@ -1,7 +1,7 @@
-# Guida per papà — vedere i tentativi di Pietro
+# Guida per papà — vedere i tentativi dello studente
 
-Il sito può mandare ogni quiz di Pietro (completato o interrotto) a un **tuo foglio Google**.
-Tu li guardi dalla **pagina di papà**: <https://fabiodeluca1977.github.io/pietro-quiz/papa.html>
+Il sito può mandare ogni quiz dello studente (completato o interrotto) a un **tuo foglio Google**.
+Tu li guardi dalla **pagina di papà**: <https://fabiodeluca1977.github.io/quizmaster/papa.html>
 
 Da fare **una volta sola**, circa 5 minuti, dal computer.
 
@@ -9,10 +9,10 @@ Da fare **una volta sola**, circa 5 minuti, dal computer.
 
 ## 1. Apri il foglio e incolla il programma
 
-1. Apri il foglio **QuizMaster — tentativi di Pietro** nella cartella *Scuola Pietro* del tuo Drive
+1. Apri il foglio **QuizMaster — tentativi dello studente** nella cartella della scuola del tuo Drive
    (se non c'è, creane uno nuovo da <https://sheets.new>).
 2. Menu **Estensioni → Apps Script**. Si apre l'editor in una nuova scheda.
-3. Apri <https://raw.githubusercontent.com/FabioDeLuca1977/pietro-quiz/main/google-apps-script/Codice.gs>,
+3. Apri <https://raw.githubusercontent.com/FabioDeLuca1977/quizmaster/main/google-apps-script/Codice.gs>,
    seleziona tutto (Ctrl+A) e copia (Ctrl+C).
 4. Nell'editor cancella tutto il testo che c'è, incolla (Ctrl+V) e clicca il dischetto **Salva**.
 
@@ -38,17 +38,17 @@ Se la riesegui, la chiave resta la stessa.
    - *Chi ha accesso*: **Chiunque**
 4. **Esegui il deployment** e copia l'**URL dell'app web** (finisce con `/exec`).
 
-«Chiunque» serve perché il telefono di Pietro possa inviare i risultati senza fare login.
+«Chiunque» serve perché il telefono dello studente possa inviare i risultati senza fare login.
 Senza `TOKEN_SITO` lo script non scrive nulla; senza `CHIAVE_PAPA` non mostra nulla.
 
 ## 4. Collega il sito
 
 Manda l'URL `/exec` a Claude (oppure scrivilo tu in `data/config.js`, alla voce `reportUrl`)
-e pubblica. Da quel momento ogni quiz di Pietro arriva nel foglio.
+e pubblica. Da quel momento ogni quiz dello studente arriva nel foglio.
 
 ## 5. Apri la pagina di papà
 
-1. Apri <https://fabiodeluca1977.github.io/pietro-quiz/papa.html> sul tuo telefono.
+1. Apri <https://fabiodeluca1977.github.io/quizmaster/papa.html> sul tuo telefono.
 2. Inserisci l'URL `/exec` e la tua `CHIAVE_PAPA`, poi **Collega**.
    Restano salvati solo su quel telefono; **Esci** cancella la chiave.
 
@@ -63,7 +63,7 @@ I codici stanno nella scheda **Utenti** del foglio:
 | nome | codice | attivo | invia risultati | ultimo accesso | note |
 |---|---|---|---|---|---|
 
-- **Pietro** ha già il suo codice, con *invia risultati = SI*: i suoi quiz arrivano nel foglio.
+- **Lo studente** ha già il suo codice, con *invia risultati = SI*: i suoi quiz arrivano nel foglio.
 - **Far entrare un compagno:** in una delle righe libere scrivi il nome e metti *attivo = SI*.
   Dagli il codice di quella riga. Lascia *invia risultati = NO*: i suoi risultati restano solo sul suo telefono
   (lo script li rifiuta comunque).
@@ -78,8 +78,8 @@ Il codice protegge l'ingresso nell'app; le domande dei quiz restano comunque nel
 
 ## Da sapere
 
-- **Se manca la rete** il risultato resta in coda sul telefono di Pietro e parte la volta successiva che apre il sito.
-- **Pulsante «📤 Manda a papà»**: a fine quiz Pietro può anche mandarti il riepilogo su WhatsApp.
+- **Se manca la rete** il risultato resta in coda sul telefono dello studente e parte la volta successiva che apre il sito.
+- **Pulsante «📤 Manda a papà»**: a fine quiz lo studente può anche mandarti il riepilogo su WhatsApp.
   Funziona subito, anche senza il foglio Google.
 - **Se modifichi `Codice.gs`** devi rifare *Esegui il deployment → Gestisci deployment → Modifica → Nuova versione*,
   altrimenti l'URL continua a usare la versione vecchia.

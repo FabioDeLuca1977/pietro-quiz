@@ -1,7 +1,7 @@
 // ============================================================
 //  data/italiano/antologia-lezioni.js  (v1)
 //  Antologia, Parte 1 «Strumenti di analisi del testo narrativo»:
-//  ripasso a slide per l'interrogazione del 18 novembre (prof Remoli).
+//  ripasso a slide per l'interrogazione del 18 novembre.
 //  Definizioni dal libro (pp. 4-9, 22-27, 37, 50-51, 58-60, 74-77,
 //  80-82, 90-93, 100-104); gli esempi citati sono quelli del libro.
 // ============================================================

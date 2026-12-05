@@ -7,7 +7,7 @@
 
 window.QUIZ_BANK = window.QUIZ_BANK || {};
 
-// ── Bisettrice, mediana, altezza (dal quaderno di Pietro) ────────
+// ── Bisettrice, mediana, altezza (dal quaderno dello studente) ────────
 window.QUIZ_BANK["bma-1"] = {
   id:"bma-1", subject:"matematica", icon:"📐", version:1, timePerQuestion:0, ordered:true,
   title:"Bisettrice, mediana, altezza",

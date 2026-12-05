@@ -164,7 +164,7 @@ window.VERIFICHE = [
     subject: "scienze",
     date:    "2026-12-01",
     title:   "Interrogazione di chimica",
-    what:    "Separazione, trasformazioni fisiche e chimiche, teorie della materia (prof Flaccavento)",
+    what:    "Separazione, trasformazioni fisiche e chimiche, teorie della materia",
     when:    "iniziata venerdì 20 novembre; martedì 24 «ripassare per l'interrogazione»",
     steps: [
       { k: "1 · La mappa", d: "Il video di 45 secondi e la sintesi a piccoli passi letta tutta di seguito",
@@ -215,7 +215,7 @@ window.VERIFICHE = [
     id:      "en-verifica",
     subject: "inglese",
     title:   "Reading comprehension test",
-    what:    "Test di comprensione del testo (prof Grossi)",
+    what:    "Test di comprensione del testo",
     when:    "venerdì 13 novembre, ore 11",
     date:    "2026-11-13",
     steps: [
@@ -235,7 +235,7 @@ window.VERIFICHE = [
     id:      "ita-antologia",
     subject: "italiano",
     title:   "Interrogazione di antologia",
-    what:    "Il testo narrativo (prof Remoli)",
+    what:    "Il testo narrativo",
     when:    "mercoledì 18 novembre",
     date:    "2026-11-18",
     steps: [
@@ -252,7 +252,7 @@ window.VERIFICHE = [
     id:      "ita-verbi",
     subject: "italiano",
     title:   "Verifica di grammatica",
-    what:    "I verbi (prof Remoli)",
+    what:    "I verbi",
     when:    "mercoledì 25 novembre, ore 8",
     date:    "2026-11-25",
     steps: [

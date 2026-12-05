@@ -2,10 +2,10 @@
 //  data/matematica/assiomi-g1-enunciati.js  (v1)
 //  Cap. G1 GEOMETRIA EUCLIDEA — Gli assiomi da enunciare a memoria
 //
-//  type:"define": Pietro scrive l'enunciato; il motore controlla le parole chiave.
+//  type:"define": lo studente scrive l'enunciato; il motore controlla le parole chiave.
 //  answerText = enunciato del prof; le parti che sul quaderno mancano sono
 //  completate con le parole del libro, cap. G1 (stesse parole della scheda assiomi-g1).
-//  Fonte: quaderno di Pietro (foto, 2 novembre 2026).
+//  Fonte: quaderno dello studente (foto, 2 novembre 2026).
 // ============================================================
 
 window.QUIZ_BANK = window.QUIZ_BANK || {};

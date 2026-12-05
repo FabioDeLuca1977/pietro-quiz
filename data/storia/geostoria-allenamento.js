@@ -158,7 +158,7 @@ window.QUIZ_BANK["geostoria-allenamento"] = {
       "options": ["Il denaro e i beni che i migranti mandano alle famiglie nel Paese d'origine", "I migranti rimandati indietro alla frontiera", "Le tasse pagate dagli stranieri", "I documenti per entrare in un Paese"], "answer": 0,
       "explanation": "Per alcuni Stati poveri sono una parte importante del PIL (p. 122)." },
 
-    // ── DALLE SLIDE DEL PROF (dispense Remoli) ─────────────────────────────
+    // ── DALLE SLIDE DEL PROF (dispense del prof) ─────────────────────────────
     { "q": "Secondo la dispensa del prof, quando ci fu il primo periodo intermedio della storia egizia?",
       "options": ["Dal 2200 al 2050 a.C.", "Dal 1750 al 1550 a.C.", "Dal 3100 al 2700 a.C.", "Dal 1550 al 1070 a.C."], "answer": 0,
       "explanation": "Dispensa «L'Antico Egitto»: 2200–2050 primo periodo intermedio, 1750–1550 secondo periodo intermedio." },

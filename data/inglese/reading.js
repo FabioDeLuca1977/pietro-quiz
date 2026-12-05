@@ -1,6 +1,6 @@
 // ============================================================
 //  data/inglese/reading.js  (v1)
-//  Reading comprehension per il test del 13 novembre (prof Grossi).
+//  Reading comprehension per il test del 13 novembre.
 //  Tre testi brevi scritti da noi, livello A1-A2, con le strutture fatte
 //  in classe (to be, have got, present simple, avverbi di frequenza,
 //  possessivi). Il primo riprende il tema della lezione del 30 ottobre

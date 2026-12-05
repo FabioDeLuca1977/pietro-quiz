@@ -95,7 +95,7 @@ const F_ALT_FUORI = (() => { const A = [30, 230], B = [170, 230], C = [260, 60],
 const F_TRE = CG.svg(CG.tri(CG.T1, ['A', 'B', 'C']) + CG.seg(CG.T1.A, [170.9, 130.1], CG.Y, 4) + CG.seg(CG.T1.C, [145, 230], CG.G, 4) + CG.seg(CG.T1.C, [95, 230], CG.C, 4)
   + SQ([95, 230], 14, -14, CG.C), 300, 270, 190);
 
-// ── Bisettrice, mediana, altezza (dal quaderno di Pietro) ────────
+// ── Bisettrice, mediana, altezza (dal quaderno dello studente) ────────
 window.LESSONS["bisettrice-mediana-altezza"] = {
   title: "Bisettrice, mediana, altezza",
   slides: [
