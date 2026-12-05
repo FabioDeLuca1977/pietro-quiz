@@ -29,14 +29,12 @@ window.VERIFICHE = [
     subject: "storia",
     date:    "2026-12-05",
     title:   "📅 Il piano · sabato 5",
-    what:    "Inglese, antologia e Sparta: tre cose da 15 minuti",
+    what:    "Inglese e Sparta: due cose da 15 minuti",
     when:    "piano di sabato 5",
     steps: [
       { k: "1 · Inglese", d: "Word list di p. 146: scrivi le traduzioni sul libro, poi l'esercizio 1",
         items: ["en-wordlist-146"] },
-      { k: "2 · Antologia", d: "Leggi il brano a p. 135. Solo lettura, niente esercizi",
-        items: ["ant-favola"] },
-      { k: "3 · Storia: Sparta, seconda parte", d: "La vita dello spartiate, chi governa (rhétra di Licurgo), le donne. Leggi anche i riquadri verdi del prof",
+      { k: "2 · Storia: Sparta, seconda parte", d: "La vita dello spartiate, chi governa (rhétra di Licurgo), le donne. Leggi anche i riquadri verdi del prof",
         items: ["sto7-sintesi-html"] }
     ]
   },
@@ -46,14 +44,12 @@ window.VERIFICHE = [
     subject: "scienze motorie",
     date:    "2026-12-06",
     title:   "📅 Il piano · domenica 6",
-    what:    "Antologia e scienze motorie",
+    what:    "Scienze motorie e Sparta a voce",
     when:    "piano di domenica 6",
     steps: [
-      { k: "1 · Antologia", d: "Fai gli esercizi a p. 136",
-        items: ["ant-favola"] },
-      { k: "2 · Scienze motorie", d: "Prima lettura della scheda: assi, piani, atteggiamenti, posizioni, movimenti. Prova a fare i movimenti con il corpo",
+      { k: "1 · Scienze motorie", d: "Prima lettura della scheda: assi, piani, atteggiamenti, posizioni, movimenti. Prova a fare i movimenti con il corpo",
         items: ["sm-scheda"] },
-      { k: "3 · Storia (5 minuti)", d: "Le 3 domande di Sparta alla fine della sintesi, a voce, senza guardare",
+      { k: "2 · Storia (5 minuti)", d: "Le 3 domande di Sparta alla fine della sintesi, a voce, senza guardare",
         items: ["sto7-sintesi-html"] }
     ]
   },
