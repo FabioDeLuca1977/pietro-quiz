@@ -32,37 +32,39 @@
 <h1>📏 Fisica · le regole per gli esercizi</h1>
 <p class="sub">La fisica di Cutnell e Johnson, cap. 2, pp. 55-59. Gli esercizi (p. 73 n. 19, 20, 26 e p. 74 n. 29) si fanno sul quaderno.</p>
 
-<div class="start"><b>Parti da qui.</b> La media la sai già fare: la media di 6 e 8 è (6 + 8) : 2 = 7. Il valore medio di una misura si calcola allo stesso modo.</div>
+<div class="start"><b>Parti da qui.</b> La media la sai già fare: la media di 6 e 8 è (6 + 8) / 2 = 7. Il valore medio di una misura si calcola allo stesso modo.</div>
 
 <h2>1 · Come si scrive il risultato di una misura <span class="pg">pp. 55-56</span></h2>
 <p class="f">x = x̄ ± Δx</p>
 <p><b>x̄</b> è il <b>valore più attendibile</b>; <b>Δx</b> («delta x») è la sua <b>incertezza</b>. Per esempio x = (1,67 ± 0,02) m: il valore esatto è, con buona approssimazione, tra x̄ − Δx e x̄ + Δx.</p>
-<p><b>Misura singola:</b> x = valore misurato ± sensibilità dello strumento.</p>
+<p><b>Misura singola:</b> x = valore misurato ± sensibilità dello strumento. Esempio del libro: un righello, l = (21,1 ± 0,1) cm.</p>
 
 <h2>2 · Molte misure: i tre passi <span class="pg">pp. 56-57</span></h2>
 <table>
 <tr><th>Passo</th><th>Che cosa fai</th><th>Formula</th></tr>
 <tr><td><b>1 · Valore medio</b></td><td>somma le misure e dividi per quante sono</td><td class="f">x̄ = (x₁ + x₂ + … + xₙ) / n</td></tr>
-<tr><td><b>2 · Errore assoluto</b> (semidispersione massima)</td><td>misura più grande meno misura più piccola, diviso due</td><td class="f">eₐ = (x<sub>max</sub> − x<sub>min</sub>) / 2</td></tr>
-<tr><td><b>3 · Confronto con la sensibilità</b></td><td>l'incertezza <b>non può mai essere più piccola</b> della sensibilità dello strumento</td><td></td></tr>
+<tr><td><b>2 · Errore assoluto</b> (semidispersione massima)</td><td>misura più grande meno misura più piccola, diviso due (se le misure non sono troppe)</td><td class="f">eₐ = (x<sub>max</sub> − x<sub>min</sub>) / 2</td></tr>
+<tr><td><b>3 · Confronto con la sensibilità</b></td><td>confronta eₐ con la sensibilità: l'incertezza <b>non può mai essere più piccola</b> della sensibilità dello strumento</td><td></td></tr>
 </table>
-<p>Esempio del libro: t = (0,71 ± 0,06) s.</p>
+<p>Esempio del libro: 5 misure da 0,65 s a 0,77 s, cronometro con sensibilità 0,01 s. Media 0,71 s; eₐ = (0,77 − 0,65) / 2 = 0,06 s, più grande di 0,01 s. Quindi <b>t = (0,71 ± 0,06) s</b>.</p>
+<p>L'incertezza che trovi è il <b>Δx</b> della formula x = x̄ ± Δx.</p>
 
 <h2>3 · Le cifre significative e l'arrotondamento <span class="pg">pp. 57-58</span></h2>
-<div class="box">Le <b>cifre significative</b> di una misura sono tutte quelle <b>esatte</b> e la <b>prima incerta</b>.</div>
+<div class="box">Le <b>cifre significative</b> di una misura sono tutte quelle <b>esatte</b> e la <b>prima incerta</b>. Gli <b>zeri all'inizio</b> non sono significativi: 0,02 m ha 1 cifra significativa.</div>
 <p><b>Le due regole per scrivere il risultato</b> (p. 58):</p>
 <ol>
 <li>l'incertezza va arrotondata a <b>una cifra significativa</b>;</li>
-<li>il valore più attendibile va arrotondato in modo che l'ultima cifra significativa sia nella <b>stessa posizione decimale</b> della cifra dell'incertezza.</li>
+<li>il valore più attendibile va arrotondato in modo che l'ultima cifra significativa sia nella <b>stessa posizione decimale</b> della cifra significativa dell'incertezza.</li>
 </ol>
 <p>Esempio del libro: t̄ = 15,58 s, eₐ = 0,21 s → eₐ = 0,2 s; t̄ = 15,6 s → <b>t = (15,6 ± 0,2) s</b>.</p>
 
 <h2>4 · L'incertezza relativa <span class="pg">pp. 58-59</span></h2>
 <table>
 <tr><td><b>Incertezza relativa</b></td><td>incertezza diviso valore più attendibile; non ha unità di misura</td><td class="f">eᵣ = Δx / x̄</td></tr>
-<tr><td><b>Incertezza percentuale</b></td><td>l'incertezza relativa in percentuale</td><td class="f">e% = eᵣ · 100</td></tr>
+<tr><td><b>Incertezza percentuale</b></td><td>l'incertezza relativa in percentuale</td><td class="f">e% = (eᵣ · 100)%</td></tr>
 </table>
-<p>L'incertezza relativa serve anche per <b>confrontare la precisione</b> di due misure: è più precisa quella con l'incertezza relativa più piccola.</p>
+<p>Esempio del libro: l = (4,26 ± 0,03) cm → eᵣ = 0,03 / 4,26 = 0,007 → e% = 0,7%.</p>
+<p>L'incertezza relativa serve anche per <b>confrontare la precisione</b> di due misure: è più precisa quella con l'incertezza relativa più piccola, anche se la sua incertezza è più grande. Esempio del libro: L = (120,4 ± 0,1) m ha eᵣ = 0,0008, più piccola di 0,007: è più precisa.</p>
 
 <div class="q"><b>✋ Rispondi a voce, senza guardare</b>
 <ol>
