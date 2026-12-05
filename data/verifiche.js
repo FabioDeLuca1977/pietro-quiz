@@ -84,7 +84,7 @@ window.VERIFICHE = [
       { k: "2 · Storia a voce", d: "Le 3 domande di Sparta alla fine della sintesi, senza guardare",
         items: ["sto7-sintesi-html"] },
       { k: "3 · Fisica (se c'è tempo)", d: "Esercizi di p. 73: n. 19, 20, 26, 29 (il 29 è a p. 74; sono per giovedì). Comincia dal 26",
-        items: ["fis-es-p73"] }
+        items: ["fis-es-p73-pdf", "fis-es-p73"] }
     ]
   },
   {
@@ -105,7 +105,22 @@ window.VERIFICHE = [
       { k: "3 · Scienze motorie", d: "Ripassa la scheda e rispondi alle 3 domande finali: domani c'è la verifica",
         items: ["sm-scheda"] },
       { k: "4 · Fisica", d: "Gli esercizi di p. 73-74 (n. 19, 20, 26, 29), se martedì non li hai finiti",
-        items: ["fis-es-p73"] }
+        items: ["fis-es-p73-pdf", "fis-es-p73"] }
+    ]
+  },
+  {
+    id:      "geo-isoscele",
+    from:    "2026-12-10",
+    subject: "matematica",
+    date:    "2026-12-12",
+    title:   "📐 Geometria: il triangolo isoscele",
+    what:    "L'argomento in corso (cap. G2, pp. G57-G59): due sessioni brevi",
+    when:    "giovedì 10 e sabato 12",
+    steps: [
+      { k: "Giovedì 10", d: "Prima lettura: le parti del triangolo isoscele, il teorema e la sua dimostrazione",
+        items: ["geo-isoscele", "geo-isoscele-pdf"] },
+      { k: "Sabato 12", d: "Il teorema inverso e bisettrice = mediana = altezza. Poi rifai a voce la dimostrazione del teorema, senza guardare: disegno, ipotesi, tesi, passaggi",
+        items: ["geo-isoscele", "geo-isoscele-pdf"] }
     ]
   },
   {
@@ -118,7 +133,7 @@ window.VERIFICHE = [
     when:    "giovedì 17 dicembre",
     steps: [
       { k: "Venerdì 11", d: "Slide da 1 a metà: strumenti, portata, sensibilità, errori. Poi le domande ✋",
-        items: ["fis-slide-m1"] },
+        items: ["fis-slide-m1", "fis-pdf-m1"] },
       { k: "Sabato 12", d: "Valore medio ed errore assoluto. Rifai l'esercizio 26 senza aiuti",
         items: ["fis-html-m1", "fis-es-p73"] },
       { k: "Lunedì 14", d: "Cifre significative e come si scrive una misura. Rifai il 20",
