@@ -192,6 +192,7 @@ window.REVIEW = [
       { "id": "fis-interr-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "🎤 Il tutor: studiamo insieme o interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-interrogazione.html", "pages": "Solo il tuo libro: un pezzo alla volta, oppure domande come all'orale" },
       { "id": "fis-tutor-fs", "topic": "Cap. 2 · La misura di una grandezza", "title": "🎤 Fisica e storia: prima il ripasso, poi l'interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-storia-tutor.html", "pages": "Scegli la materia: ripasso pezzo per pezzo, poi 8 domande con il voto" },
       { "id": "fis-es-p73", "topic": "Cap. 2 · La misura di una grandezza", "title": "✏️ Esercizi per giovedì 10: p. 73 n. 19, 20, 26 e p. 74 n. 29, guidati", "html": "ripasso/fisica-esercizi-p73.html", "pages": "Un aiuto a scomparsa per ogni passo; si controlla con il risultato del libro" },
+      { "id": "fis-es-p73-pdf", "topic": "Cap. 2 · La misura di una grandezza", "title": "🖨️ Gli esercizi guidati da stampare (5 pagine)", "pdf": "stampa/fisica-esercizi-p73.pdf", "pdfPages": 5, "pages": "Gli esercizi prima, gli aiuti tutti in fondo" },
       { "id": "fis-slide-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "Slide da scorrere (telefono e PC)", "html": "ripasso/fisica-slide.html", "pages": "27 slide grandi, una idea alla volta, pp. 51-59" },
       { "id": "fis-html-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "Strumenti, errori, incertezza, cifre significative, incertezza relativa (§1-6)", "html": "ripasso/fisica-misura.html", "pages": "pp. 51-59, con le domande ✋ e il ripasso a voce" },
       { "id": "fis-pdf-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "La misura di una grandezza: da stampare (12 pagine)", "pdf": "stampa/fisica-misura-sintesi.pdf", "pdfPages": 12, "pages": "pp. 51-59, con gli esercizi assegnati" },
@@ -705,7 +706,8 @@ window.REVIEW = [
     "icon": "🏃",
     "color": "#c2410c",
     "items": [
-      { "id": "sm-scheda", "topic": "Verifica di giovedì 10 dicembre", "title": "🏃 Il linguaggio delle scienze motorie: la scheda", "html": "ripasso/scienze-motorie-linguaggio.html", "pages": "Assi, piani, atteggiamenti, posizioni, movimenti, ossa e muscoli (dalle slide del prof)" }
+      { "id": "sm-scheda", "topic": "Verifica di giovedì 10 dicembre", "title": "🏃 Il linguaggio delle scienze motorie: la scheda", "html": "ripasso/scienze-motorie-linguaggio.html", "pages": "Assi, piani, atteggiamenti, posizioni, movimenti, ossa e muscoli (dalle slide del prof)" },
+      { "id": "sm-scheda-pdf", "topic": "Verifica di giovedì 10 dicembre", "title": "🖨️ La scheda da stampare (4 pagine)", "pdf": "stampa/scienze-motorie-linguaggio.pdf", "pdfPages": 4, "pages": "Tutte le schermate su carta, con i nomi di ossa e muscoli" }
     ]
   },
   {
