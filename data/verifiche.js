@@ -44,13 +44,15 @@ window.VERIFICHE = [
     subject: "scienze motorie",
     date:    "2026-12-06",
     title:   "📅 Il piano · domenica 6",
-    what:    "Scienze motorie e Sparta a voce",
+    what:    "Scienze motorie, Sparta a voce, le regole della favola",
     when:    "piano di domenica 6",
     steps: [
       { k: "1 · Scienze motorie", d: "Prima lettura della scheda: assi, piani, atteggiamenti, posizioni, movimenti. Prova a fare i movimenti con il corpo",
         items: ["sm-scheda"] },
       { k: "2 · Storia (5 minuti)", d: "Le 3 domande di Sparta alla fine della sintesi, a voce, senza guardare",
-        items: ["sto7-sintesi-html"] }
+        items: ["sto7-sintesi-html"] },
+      { k: "3 · Antologia (10 minuti)", d: "Le regole della favola: leggi la sintesi e rispondi alle 3 domande a voce",
+        items: ["ant-favola-regole"] }
     ]
   },
   {
