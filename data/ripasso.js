@@ -144,7 +144,7 @@ window.REVIEW = [
     "color": "#dc2626",
     "items": [
       { "id": "sto7-sintesi-html", "topic": "Cap. 7 · Sparta e Atene (per mercoledì 9 e giovedì 10)", "title": "📄 Sparta e Atene fino a Solone: la sintesi (telefono e PC)", "html": "ripasso/storia-cap7-sintesi.html", "pages": "pp. 184-195 e le slide del prof: tre gruppi sociali, rhétra di Licurgo, arconti, Dracone, Solone, confronto" },
-      { "id": "sto7-sintesi-pdf", "topic": "Cap. 7 · Sparta e Atene (per mercoledì 9 e giovedì 10)", "title": "📄 La sintesi da stampare (7 pagine)", "pdf": "stampa/storia-cap7-sintesi.pdf", "pdfPages": 7, "pages": "Con 3 domande a voce per ogni parte" },
+      { "id": "sto7-sintesi-pdf", "topic": "Cap. 7 · Sparta e Atene (per mercoledì 9 e giovedì 10)", "title": "📄 La sintesi da stampare (5 pagine)", "pdf": "stampa/storia-cap7-sintesi.pdf", "pdfPages": 5, "pages": "Con 3 domande a voce per ogni parte" },
       { "id": "sto7-tutor", "topic": "Cap. 7 · Sparta e Atene (per mercoledì 9 e giovedì 10)", "title": "🎤 Il tutor (ChatGPT con la voce): pezzi 11 e 12", "html": "ripasso/storia-interrogazione.html", "pages": "Stesso tutor di storia: scegli Sparta o Atene" },
       { "id": "sto-interr-5", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "🎤 Il tutor: studiamo insieme o interrogazione (ChatGPT con la voce)", "html": "ripasso/storia-interrogazione.html", "pages": "Solo il libro e le slide del prof: un pezzo alla volta, oppure domande come all'orale" },
       { "id": "sto-tutor-fs", "topic": "Cap. 5-6 · Minoici, Micenei e Grecia delle poleis", "title": "🎤 Fisica e storia: prima il ripasso, poi l'interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-storia-tutor.html", "pages": "Scegli la materia: ripasso pezzo per pezzo, poi 8 domande con il voto" },
@@ -195,10 +195,10 @@ window.REVIEW = [
       { "id": "fis-interr-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "🎤 Il tutor: studiamo insieme o interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-interrogazione.html", "pages": "Solo il tuo libro: un pezzo alla volta, oppure domande come all'orale" },
       { "id": "fis-tutor-fs", "topic": "Cap. 2 · La misura di una grandezza", "title": "🎤 Fisica e storia: prima il ripasso, poi l'interrogazione (ChatGPT con la voce)", "html": "ripasso/fisica-storia-tutor.html", "pages": "Scegli la materia: ripasso pezzo per pezzo, poi 8 domande con il voto" },
       { "id": "fis-es-p73", "topic": "Cap. 2 · La misura di una grandezza", "title": "✏️ Esercizi per giovedì 10: p. 73 n. 19, 20, 26 e p. 74 n. 29, guidati", "html": "ripasso/fisica-esercizi-p73.html", "pages": "Un aiuto a scomparsa per ogni passo; si controlla con il risultato del libro" },
-      { "id": "fis-es-p73-pdf", "topic": "Cap. 2 · La misura di una grandezza", "title": "🖨️ Le regole per gli esercizi, da stampare (2 pagine)", "pdf": "stampa/fisica-regole-esercizi.pdf", "pdfPages": 2, "pages": "Come si scrive una misura, i tre passi, le cifre significative, l'incertezza relativa. Gli esercizi si fanno sul quaderno" },
+      { "id": "fis-es-p73-pdf", "topic": "Cap. 2 · La misura di una grandezza", "title": "🖨️ Le regole per gli esercizi, da stampare (1 pagina)", "pdf": "stampa/fisica-regole-esercizi.pdf", "pdfPages": 1, "pages": "Come si scrive una misura, i tre passi, le cifre significative, l'incertezza relativa. Gli esercizi si fanno sul quaderno" },
       { "id": "fis-slide-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "Slide da scorrere (telefono e PC)", "html": "ripasso/fisica-slide.html", "pages": "27 slide grandi, una idea alla volta, pp. 51-59" },
       { "id": "fis-html-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "Strumenti, errori, incertezza, cifre significative, incertezza relativa (§1-6)", "html": "ripasso/fisica-misura.html", "pages": "pp. 51-59, con le domande ✋ e il ripasso a voce" },
-      { "id": "fis-pdf-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "La misura di una grandezza: da stampare (12 pagine)", "pdf": "stampa/fisica-misura-sintesi.pdf", "pdfPages": 12, "pages": "pp. 51-59, con gli esercizi assegnati" },
+      { "id": "fis-pdf-m1", "topic": "Cap. 2 · La misura di una grandezza", "title": "La misura di una grandezza: da stampare (10 pagine)", "pdf": "stampa/fisica-misura-sintesi.pdf", "pdfPages": 10, "pages": "pp. 51-59, con gli esercizi assegnati" },
       {
         "id": "fis-1",
         "topic": "Unità 0 · La matematica per cominciare",
@@ -288,7 +288,7 @@ window.REVIEW = [
     "color": "#7c3aed",
     "items": [
       { "id": "geo-isoscele", "topic": "Geometria · cap. G2 Triangoli", "title": "📐 Il triangolo isoscele: teoremi e dimostrazioni", "html": "ripasso/geometria-triangolo-isoscele.html", "pages": "Matematica multimediale.blu, §4 pp. G57-G59: le parole, il teorema e l'inverso passo per passo, bisettrice = mediana = altezza" },
-      { "id": "geo-isoscele-pdf", "topic": "Geometria · cap. G2 Triangoli", "title": "🖨️ Il triangolo isoscele da stampare (4 pagine)", "pdf": "stampa/geometria-triangolo-isoscele.pdf", "pdfPages": 4, "pages": "Tutte le schermate su carta, con le dimostrazioni passo per passo" },
+      { "id": "geo-isoscele-pdf", "topic": "Geometria · cap. G2 Triangoli", "title": "🖨️ Il triangolo isoscele da stampare (3 pagine)", "pdf": "stampa/geometria-triangolo-isoscele.pdf", "pdfPages": 3, "pages": "Tutte le schermate su carta, con le dimostrazioni passo per passo" },
       {
         "id": "vid-p01",
         "topic": "Inizia da qui",
@@ -711,7 +711,7 @@ window.REVIEW = [
     "color": "#c2410c",
     "items": [
       { "id": "sm-scheda", "topic": "Verifica di giovedì 10 dicembre", "title": "🏃 Il linguaggio delle scienze motorie: la scheda", "html": "ripasso/scienze-motorie-linguaggio.html", "pages": "Assi, piani, atteggiamenti, posizioni, movimenti, ossa e muscoli (dalle slide del prof)" },
-      { "id": "sm-scheda-pdf", "topic": "Verifica di giovedì 10 dicembre", "title": "🖨️ La scheda da stampare (4 pagine)", "pdf": "stampa/scienze-motorie-linguaggio.pdf", "pdfPages": 4, "pages": "Tutte le schermate su carta, con i nomi di ossa e muscoli" }
+      { "id": "sm-scheda-pdf", "topic": "Verifica di giovedì 10 dicembre", "title": "🖨️ La scheda da stampare (3 pagine)", "pdf": "stampa/scienze-motorie-linguaggio.pdf", "pdfPages": 3, "pages": "Tutte le schermate su carta, con i nomi di ossa e muscoli" }
     ]
   },
   {
@@ -723,7 +723,7 @@ window.REVIEW = [
       { "id": "arte-mappa-html", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "🗺️ La mappa (telefono e PC)", "html": "ripasso/arte-mappa.html", "pages": "Cicladi e Creta su una pagina, Egizi sull'altra" },
       { "id": "arte-mappa-pdf", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "🗺️ La mappa da stampare (2 pagine, in orizzontale)", "pdf": "stampa/arte-mappa.pdf", "pdfPages": 2, "pages": "Un'opera del libro per ogni ramo" },
       { "id": "arte-sintesi-html", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "📄 La sintesi (telefono e PC)", "html": "ripasso/arte-sintesi.html", "pages": "Cicladi, Creta, ripasso Egizi: opere, date e classificazioni del libro" },
-      { "id": "arte-sintesi-pdf", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "📄 La sintesi da stampare (5 pagine)", "pdf": "stampa/arte-sintesi.pdf", "pdfPages": 5, "pages": "Con 3 domande a voce per ogni parte" }
+      { "id": "arte-sintesi-pdf", "topic": "Arte · interrogazione venerdì 4 dicembre", "title": "📄 La sintesi da stampare (4 pagine)", "pdf": "stampa/arte-sintesi.pdf", "pdfPages": 4, "pages": "Con 3 domande a voce per ogni parte" }
     ]
   },
   {
